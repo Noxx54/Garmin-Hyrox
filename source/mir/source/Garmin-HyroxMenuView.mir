@@ -91,328 +91,400 @@ _home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuVie
         invoke %tmp.2 %tmp.3();
 _home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_53_26_55_4_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 57; @symbol_functiondef = [onLayout,57,13,21]; @symbol_param<0> = [dc,57,22,24]; @symbol_param<0>_type<0> = [Dc,57,28,30]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 58; @symbol_functiondef = [onLayout,58,13,21]; @symbol_param<0> = [dc,58,22,24]; @symbol_param<0>_type<0> = [Dc,58,28,30]; ]
     function onLayout(dc as Dc) as Void {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_57_40_59_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 58 8 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_58_40_60_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 59 8 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 58 23 25 ];
-        symbol [ getHeight %tmp.2 58 26 35 ];
+        symbol [ dc %tmp.1 59 23 25 ];
+        symbol [ getHeight %tmp.2 59 26 35 ];
         %tmp.2 = getv function %tmp.1 :getHeight;
         %tmp.3 = invoke %tmp.1 %tmp.2();
-        symbol [ screenHeight ? 58 8 20 ];
+        symbol [ screenHeight ? 59 8 20 ];
         putv self :screenHeight %tmp.3;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_57_40_59_4_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_58_40_60_4_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 61; @symbol_functiondef = [onShow,61,13,19]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 62; @symbol_functiondef = [onShow,62,13,19]; ]
     function onShow() as Void {
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 64; @symbol_functiondef = [onUpdate,64,13,21]; @symbol_param<0> = [dc,64,22,24]; @symbol_param<0>_type<0> = [Dc,64,28,30]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 65; @symbol_functiondef = [onUpdate,65,13,21]; @symbol_param<0> = [dc,65,22,24]; @symbol_param<0>_type<0> = [Dc,65,28,30]; ]
     function onUpdate(dc as Dc) as Void {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start:
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 66 8 ]
-        symbol [ View %tmp.2 66 8 12 ];
-        %tmp.2 = getv ? :View;
-        symbol [ onUpdate %tmp.3 66 13 21 ];
-        %tmp.3 = getv function %tmp.2 :onUpdate;
-        %tmp.4 = lgetv %dc;
-        symbol [ dc %tmp.4 66 22 24 ];
-        invoke %tmp.2 %tmp.3(%tmp.4);
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 66 8 10 ];
+        symbol [ clear %tmp.2 66 11 16 ];
+        %tmp.2 = getv function %tmp.1 :clear;
+        invoke %tmp.1 %tmp.2();
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 68 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop" ]
-        %width.1 = local;
-        symbol [ width %width.1 68 12 17 ];
-        %tmp.5 = lgetv %dc;
-        symbol [ dc %tmp.5 68 20 22 ];
-        symbol [ getWidth %tmp.6 68 23 31 ];
-        %tmp.6 = getv function %tmp.5 :getWidth;
-        %tmp.7 = invoke %tmp.5 %tmp.6();
-        lputv %width.1 %tmp.7;
-        symbol [ width %width.1 68 12 17 ];
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %bitmap.1 = local;
+        symbol [ bitmap %bitmap.1 68 12 18 ];
+        symbol [ WatchUi %tmp.3 68 21 28 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.4 68 29 41 ];
+        %tmp.4 = getv function %tmp.3 :loadResource;
+        symbol [ Rez %tmp.6 68 42 45 ];
+        %tmp.6 = getv ? :Rez;
+        symbol [ Drawables %tmp.7 68 46 55 ];
+        %tmp.7 = getv %tmp.6 :Drawables;
+        symbol [ fondvide %tmp.8 68 56 64 ];
+        %tmp.8 = getv %tmp.7 :fondvide;
+        %tmp.9 = invoke %tmp.3 %tmp.4(%tmp.8);
+        lputv %bitmap.1 %tmp.9;
+        symbol [ bitmap %bitmap.1 68 12 18 ];
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 69 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop" ]
-        %height.2 = local;
-        symbol [ height %height.2 69 12 18 ];
-        %tmp.8 = lgetv %dc;
-        symbol [ dc %tmp.8 69 21 23 ];
-        symbol [ getHeight %tmp.9 69 24 33 ];
-        %tmp.9 = getv function %tmp.8 :getHeight;
-        %tmp.10 = invoke %tmp.8 %tmp.9();
-        lputv %height.2 %tmp.10;
-        symbol [ height %height.2 69 12 18 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 70 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop" ]
-        %centerX.3 = local;
-        symbol [ centerX %centerX.3 70 12 19 ];
-        %tmp.11 = lgetv %width.1;
-        symbol [ width %tmp.11 70 22 27 ];
-        %tmp.12 = 2;
-        %tmp.13 = div %tmp.11 %tmp.12;
-        lputv %centerX.3 %tmp.13;
-        symbol [ centerX %centerX.3 70 12 19 ];
+        %tmp.10 = lgetv %dc;
+        symbol [ dc %tmp.10 69 8 10 ];
+        symbol [ drawBitmap %tmp.11 69 11 21 ];
+        %tmp.11 = getv function %tmp.10 :drawBitmap;
+        %tmp.12 = 0;
+        %tmp.13 = 0;
+        %tmp.14 = lgetv %bitmap.1;
+        symbol [ bitmap %tmp.14 69 28 34 ];
+        invoke %tmp.10 %tmp.11(%tmp.12, %tmp.13, %tmp.14);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 72 8 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %width.2 = local;
+        symbol [ width %width.2 72 12 17 ];
+        %tmp.15 = lgetv %dc;
+        symbol [ dc %tmp.15 72 20 22 ];
+        symbol [ getWidth %tmp.16 72 23 31 ];
+        %tmp.16 = getv function %tmp.15 :getWidth;
+        %tmp.17 = invoke %tmp.15 %tmp.16();
+        lputv %width.2 %tmp.17;
+        symbol [ width %width.2 72 12 17 ];
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 73 8 ]
-        %tmp.14 = lgetv %dc;
-        symbol [ dc %tmp.14 73 8 10 ];
-        symbol [ setColor %tmp.15 73 11 19 ];
-        %tmp.15 = getv function %tmp.14 :setColor;
-        symbol [ Graphics %tmp.16 74 12 20 ];
-        %tmp.16 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.17 74 21 32 ];
-        %tmp.17 = getv %tmp.16 :COLOR_BLACK;
-        symbol [ Graphics %tmp.18 75 12 20 ];
-        %tmp.18 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.19 75 21 32 ];
-        %tmp.19 = getv %tmp.18 :COLOR_BLACK;
-        invoke %tmp.14 %tmp.15(%tmp.17, %tmp.19);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 78 8 ]
-        %tmp.20 = lgetv %dc;
-        symbol [ dc %tmp.20 78 8 10 ];
-        symbol [ clear %tmp.21 78 11 16 ];
-        %tmp.21 = getv function %tmp.20 :clear;
-        invoke %tmp.20 %tmp.21();
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 84 8 ]
-        %tmp.22 = lgetv %dc;
-        symbol [ dc %tmp.22 84 8 10 ];
-        symbol [ setColor %tmp.23 84 11 19 ];
-        %tmp.23 = getv function %tmp.22 :setColor;
-        symbol [ Graphics %tmp.24 85 12 20 ];
-        %tmp.24 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.25 85 21 32 ];
-        %tmp.25 = getv %tmp.24 :COLOR_WHITE;
-        symbol [ Graphics %tmp.26 86 12 20 ];
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %height.3 = local;
+        symbol [ height %height.3 73 12 18 ];
+        %tmp.18 = lgetv %dc;
+        symbol [ dc %tmp.18 73 21 23 ];
+        symbol [ getHeight %tmp.19 73 24 33 ];
+        %tmp.19 = getv function %tmp.18 :getHeight;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        lputv %height.3 %tmp.20;
+        symbol [ height %height.3 73 12 18 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 74 8 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %centerX.4 = local;
+        symbol [ centerX %centerX.4 74 12 19 ];
+        %tmp.21 = lgetv %width.2;
+        symbol [ width %tmp.21 74 22 27 ];
+        %tmp.22 = 2;
+        %tmp.23 = div %tmp.21 %tmp.22;
+        lputv %centerX.4 %tmp.23;
+        symbol [ centerX %centerX.4 74 12 19 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 80 8 ]
+        %tmp.24 = lgetv %dc;
+        symbol [ dc %tmp.24 80 8 10 ];
+        symbol [ setColor %tmp.25 80 11 19 ];
+        %tmp.25 = getv function %tmp.24 :setColor;
+        symbol [ Graphics %tmp.26 81 12 20 ];
         %tmp.26 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.27 86 21 38 ];
-        %tmp.27 = getv %tmp.26 :COLOR_TRANSPARENT;
-        invoke %tmp.22 %tmp.23(%tmp.25, %tmp.27);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 89 0 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop" ]
-        %symbole.4 = local;
-        symbol [ symbole %symbole.4 89 4 11 ];
-        %tmp.28 = "0";
-        lputv %symbole.4 %tmp.28;
-        symbol [ symbole %symbole.4 89 4 11 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 90 0 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_0_92_4_if_stmt:
-        symbol [ stationEnabled %tmp.30 90 4 18 ];
-        %tmp.30 = getv ? :stationEnabled;
-        symbol [ selectedStation %tmp.32 90 19 34 ];
-        %tmp.32 = getv ? :selectedStation;
-        %tmp.33 = agetv %tmp.30 %tmp.32;
-        bf %tmp.33 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_0_92_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_0_92_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_37_92_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 91 8 ]
-        %tmp.34 = "1";
-        lputv %symbole.4 %tmp.34;
-        symbol [ symbole %symbole.4 91 8 15 ];
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_37_92_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_0_92_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_90_0_92_4_if_end:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 94 4 ]
-        %tmp.35 = lgetv %dc;
-        symbol [ dc %tmp.35 94 4 6 ];
-        symbol [ drawText %tmp.36 94 7 15 ];
-        %tmp.36 = getv function %tmp.35 :drawText;
-        %tmp.37 = lgetv %centerX.3;
-        symbol [ centerX %tmp.37 95 8 15 ];
-        %tmp.38 = lgetv %height.2;
-        symbol [ height %tmp.38 96 8 14 ];
-        %tmp.39 = 4;
-        %tmp.40 = div %tmp.38 %tmp.39;
-        symbol [ Graphics %tmp.41 97 8 16 ];
-        %tmp.41 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.42 97 17 28 ];
-        %tmp.42 = getv %tmp.41 :FONT_MEDIUM;
-        %tmp.43 = lgetv %symbole.4;
-        symbol [ symbole %tmp.43 98 8 15 ];
-        %tmp.44 = " ";
-        %tmp.45 = add %tmp.43 %tmp.44;
-        symbol [ stations %tmp.47 98 24 32 ];
-        %tmp.47 = getv ? :stations;
-        symbol [ selectedStation %tmp.49 98 33 48 ];
-        %tmp.49 = getv ? :selectedStation;
-        %tmp.50 = agetv %tmp.47 %tmp.49;
-        %tmp.51 = add %tmp.45 %tmp.50;
-        symbol [ Graphics %tmp.52 99 8 16 ];
-        %tmp.52 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.53 99 17 36 ];
-        %tmp.53 = getv %tmp.52 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.35 %tmp.36(%tmp.37, %tmp.40, %tmp.42, %tmp.51, %tmp.53);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 103 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop" ]
-        %symbole2.5 = local;
-        symbol [ symbole2 %symbole2.5 103 8 16 ];
-        %tmp.54 = "0";
-        lputv %symbole2.5 %tmp.54;
-        symbol [ symbole2 %symbole2.5 103 8 16 ];
+        symbol [ COLOR_WHITE %tmp.27 81 21 32 ];
+        %tmp.27 = getv %tmp.26 :COLOR_WHITE;
+        symbol [ Graphics %tmp.28 82 12 20 ];
+        %tmp.28 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.29 82 21 38 ];
+        %tmp.29 = getv %tmp.28 :COLOR_TRANSPARENT;
+        invoke %tmp.24 %tmp.25(%tmp.27, %tmp.29);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 85 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %symbole.5 = local;
+        symbol [ symbole %symbole.5 85 4 11 ];
+        %tmp.30 = "0";
+        lputv %symbole.5 %tmp.30;
+        symbol [ symbole %symbole.5 85 4 11 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 86 0 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_0_88_4_if_stmt:
+        symbol [ stationEnabled %tmp.32 86 4 18 ];
+        %tmp.32 = getv ? :stationEnabled;
+        symbol [ selectedStation %tmp.34 86 19 34 ];
+        %tmp.34 = getv ? :selectedStation;
+        %tmp.35 = agetv %tmp.32 %tmp.34;
+        bf %tmp.35 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_0_88_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_0_88_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_37_88_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 87 8 ]
+        %tmp.36 = "1";
+        lputv %symbole.5 %tmp.36;
+        symbol [ symbole %symbole.5 87 8 15 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_37_88_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_0_88_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_86_0_88_4_if_end:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 90 4 ]
+        %tmp.37 = lgetv %dc;
+        symbol [ dc %tmp.37 90 4 6 ];
+        symbol [ drawText %tmp.38 90 7 15 ];
+        %tmp.38 = getv function %tmp.37 :drawText;
+        %tmp.39 = lgetv %centerX.4;
+        symbol [ centerX %tmp.39 91 8 15 ];
+        %tmp.40 = lgetv %height.3;
+        symbol [ height %tmp.40 92 8 14 ];
+        %tmp.41 = 5;
+        %tmp.42 = div %tmp.40 %tmp.41;
+        %tmp.43 = 15;
+        %tmp.44 = sub %tmp.42 %tmp.43;
+        symbol [ Graphics %tmp.45 93 8 16 ];
+        %tmp.45 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.46 93 17 26 ];
+        %tmp.46 = getv %tmp.45 :FONT_TINY;
+        %tmp.47 = lgetv %symbole.5;
+        symbol [ symbole %tmp.47 94 8 15 ];
+        %tmp.48 = " ";
+        %tmp.49 = add %tmp.47 %tmp.48;
+        symbol [ stations %tmp.51 94 24 32 ];
+        %tmp.51 = getv ? :stations;
+        symbol [ selectedStation %tmp.53 94 33 48 ];
+        %tmp.53 = getv ? :selectedStation;
+        %tmp.54 = agetv %tmp.51 %tmp.53;
+        %tmp.55 = add %tmp.49 %tmp.54;
+        symbol [ Graphics %tmp.56 95 8 16 ];
+        %tmp.56 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.57 95 17 36 ];
+        %tmp.57 = getv %tmp.56 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.37 %tmp.38(%tmp.39, %tmp.44, %tmp.46, %tmp.55, %tmp.57);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 99 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %symbole2.6 = local;
+        symbol [ symbole2 %symbole2.6 99 8 16 ];
+        %tmp.58 = "0";
+        lputv %symbole2.6 %tmp.58;
+        symbol [ symbole2 %symbole2.6 99 8 16 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 100 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_4_102_4_if_stmt:
+        symbol [ stationEnabled %tmp.60 100 8 22 ];
+        %tmp.60 = getv ? :stationEnabled;
+        symbol [ selectedStation %tmp.62 100 23 38 ];
+        %tmp.62 = getv ? :selectedStation;
+        %tmp.63 = 1;
+        %tmp.64 = add %tmp.62 %tmp.63;
+        %tmp.65 = agetv %tmp.60 %tmp.64;
+        bf %tmp.65 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_4_102_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_4_102_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_45_102_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 101 8 ]
+        %tmp.66 = "1";
+        lputv %symbole2.6 %tmp.66;
+        symbol [ symbole2 %symbole2.6 101 8 16 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_45_102_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_4_102_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_100_4_102_4_if_end:
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 104 4 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_4_106_4_if_stmt:
-        symbol [ stationEnabled %tmp.56 104 8 22 ];
-        %tmp.56 = getv ? :stationEnabled;
-        symbol [ selectedStation %tmp.58 104 23 38 ];
-        %tmp.58 = getv ? :selectedStation;
-        %tmp.59 = 1;
-        %tmp.60 = add %tmp.58 %tmp.59;
-        %tmp.61 = agetv %tmp.56 %tmp.60;
-        bf %tmp.61 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_4_106_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_4_106_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_45_106_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 105 8 ]
-        %tmp.62 = "1";
-        lputv %symbole2.5 %tmp.62;
-        symbol [ symbole2 %symbole2.5 105 8 16 ];
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_45_106_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_4_106_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_104_4_106_4_if_end:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 108 4 ]
-        %tmp.63 = lgetv %dc;
-        symbol [ dc %tmp.63 108 4 6 ];
-        symbol [ drawText %tmp.64 108 7 15 ];
-        %tmp.64 = getv function %tmp.63 :drawText;
-        %tmp.65 = lgetv %centerX.3;
-        symbol [ centerX %tmp.65 109 8 15 ];
-        %tmp.66 = lgetv %height.2;
-        symbol [ height %tmp.66 110 8 14 ];
-        %tmp.67 = 2;
-        %tmp.68 = div %tmp.66 %tmp.67;
-        symbol [ Graphics %tmp.69 111 8 16 ];
-        %tmp.69 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.70 111 17 28 ];
-        %tmp.70 = getv %tmp.69 :FONT_MEDIUM;
-        %tmp.71 = lgetv %symbole2.5;
-        symbol [ symbole2 %tmp.71 112 8 16 ];
-        %tmp.72 = " ";
-        %tmp.73 = add %tmp.71 %tmp.72;
-        symbol [ stations %tmp.75 112 25 33 ];
-        %tmp.75 = getv ? :stations;
-        symbol [ selectedStation %tmp.77 112 34 49 ];
-        %tmp.77 = getv ? :selectedStation;
-        %tmp.78 = 1;
-        %tmp.79 = add %tmp.77 %tmp.78;
-        %tmp.80 = agetv %tmp.75 %tmp.79;
-        %tmp.81 = add %tmp.73 %tmp.80;
-        symbol [ Graphics %tmp.82 113 8 16 ];
-        %tmp.82 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.83 113 17 36 ];
-        %tmp.83 = getv %tmp.82 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.63 %tmp.64(%tmp.65, %tmp.68, %tmp.70, %tmp.81, %tmp.83);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 117 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop" ]
-        %symbole3.6 = local;
-        symbol [ symbole3 %symbole3.6 117 8 16 ];
-        %tmp.84 = "0";
-        lputv %symbole3.6 %tmp.84;
-        symbol [ symbole3 %symbole3.6 117 8 16 ];
+        %tmp.67 = lgetv %dc;
+        symbol [ dc %tmp.67 104 4 6 ];
+        symbol [ drawText %tmp.68 104 7 15 ];
+        %tmp.68 = getv function %tmp.67 :drawText;
+        %tmp.69 = lgetv %centerX.4;
+        symbol [ centerX %tmp.69 105 8 15 ];
+        %tmp.70 = lgetv %height.3;
+        symbol [ height %tmp.70 106 8 14 ];
+        %tmp.71 = 2;
+        %tmp.72 = mul %tmp.70 %tmp.71;
+        %tmp.73 = 5;
+        %tmp.74 = div %tmp.72 %tmp.73;
+        %tmp.75 = 15;
+        %tmp.76 = sub %tmp.74 %tmp.75;
+        symbol [ Graphics %tmp.77 107 8 16 ];
+        %tmp.77 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.78 107 17 26 ];
+        %tmp.78 = getv %tmp.77 :FONT_TINY;
+        %tmp.79 = lgetv %symbole2.6;
+        symbol [ symbole2 %tmp.79 108 8 16 ];
+        %tmp.80 = " ";
+        %tmp.81 = add %tmp.79 %tmp.80;
+        symbol [ stations %tmp.83 108 25 33 ];
+        %tmp.83 = getv ? :stations;
+        symbol [ selectedStation %tmp.85 108 34 49 ];
+        %tmp.85 = getv ? :selectedStation;
+        %tmp.86 = 1;
+        %tmp.87 = add %tmp.85 %tmp.86;
+        %tmp.88 = agetv %tmp.83 %tmp.87;
+        %tmp.89 = add %tmp.81 %tmp.88;
+        symbol [ Graphics %tmp.90 109 8 16 ];
+        %tmp.90 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.91 109 17 36 ];
+        %tmp.91 = getv %tmp.90 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.67 %tmp.68(%tmp.69, %tmp.76, %tmp.78, %tmp.89, %tmp.91);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 113 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %symbole3.7 = local;
+        symbol [ symbole3 %symbole3.7 113 8 16 ];
+        %tmp.92 = "0";
+        lputv %symbole3.7 %tmp.92;
+        symbol [ symbole3 %symbole3.7 113 8 16 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 114 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_4_116_4_if_stmt:
+        symbol [ stationEnabled %tmp.94 114 8 22 ];
+        %tmp.94 = getv ? :stationEnabled;
+        symbol [ selectedStation %tmp.96 114 23 38 ];
+        %tmp.96 = getv ? :selectedStation;
+        %tmp.97 = 2;
+        %tmp.98 = add %tmp.96 %tmp.97;
+        %tmp.99 = agetv %tmp.94 %tmp.98;
+        bf %tmp.99 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_4_116_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_4_116_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_45_116_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 115 8 ]
+        %tmp.100 = "1";
+        lputv %symbole3.7 %tmp.100;
+        symbol [ symbole3 %symbole3.7 115 8 16 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_45_116_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_4_116_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_114_4_116_4_if_end:
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 118 4 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_4_120_4_if_stmt:
-        symbol [ stationEnabled %tmp.86 118 8 22 ];
-        %tmp.86 = getv ? :stationEnabled;
-        symbol [ selectedStation %tmp.88 118 23 38 ];
-        %tmp.88 = getv ? :selectedStation;
-        %tmp.89 = 2;
-        %tmp.90 = add %tmp.88 %tmp.89;
-        %tmp.91 = agetv %tmp.86 %tmp.90;
-        bf %tmp.91 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_4_120_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_4_120_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_45_120_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 119 8 ]
-        %tmp.92 = "1";
-        lputv %symbole3.6 %tmp.92;
-        symbol [ symbole3 %symbole3.6 119 8 16 ];
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_45_120_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_4_120_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_118_4_120_4_if_end:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 122 4 ]
-        %tmp.93 = lgetv %dc;
-        symbol [ dc %tmp.93 122 4 6 ];
-        symbol [ drawText %tmp.94 122 7 15 ];
-        %tmp.94 = getv function %tmp.93 :drawText;
-        %tmp.95 = lgetv %centerX.3;
-        symbol [ centerX %tmp.95 123 8 15 ];
-        %tmp.96 = lgetv %height.2;
-        symbol [ height %tmp.96 124 8 14 ];
-        %tmp.97 = 3;
-        %tmp.98 = mul %tmp.96 %tmp.97;
-        %tmp.99 = 4;
-        %tmp.100 = div %tmp.98 %tmp.99;
-        symbol [ Graphics %tmp.101 125 8 16 ];
-        %tmp.101 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.102 125 17 28 ];
-        %tmp.102 = getv %tmp.101 :FONT_MEDIUM;
-        %tmp.103 = lgetv %symbole3.6;
-        symbol [ symbole3 %tmp.103 126 8 16 ];
-        %tmp.104 = " ";
-        %tmp.105 = add %tmp.103 %tmp.104;
-        symbol [ stations %tmp.107 126 25 33 ];
-        %tmp.107 = getv ? :stations;
-        symbol [ selectedStation %tmp.109 126 34 49 ];
-        %tmp.109 = getv ? :selectedStation;
-        %tmp.110 = 2;
-        %tmp.111 = add %tmp.109 %tmp.110;
-        %tmp.112 = agetv %tmp.107 %tmp.111;
-        %tmp.113 = add %tmp.105 %tmp.112;
-        symbol [ Graphics %tmp.114 127 8 16 ];
-        %tmp.114 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.115 127 17 36 ];
-        %tmp.115 = getv %tmp.114 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.93 %tmp.94(%tmp.95, %tmp.100, %tmp.102, %tmp.113, %tmp.115);
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_64_40_131_4_stop:
-    }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 133; @symbol_functiondef = [onHide,133,13,19]; ]
-    function onHide() as Void {
+        %tmp.101 = lgetv %dc;
+        symbol [ dc %tmp.101 118 4 6 ];
+        symbol [ drawText %tmp.102 118 7 15 ];
+        %tmp.102 = getv function %tmp.101 :drawText;
+        %tmp.103 = lgetv %centerX.4;
+        symbol [ centerX %tmp.103 119 8 15 ];
+        %tmp.104 = lgetv %height.3;
+        symbol [ height %tmp.104 120 8 14 ];
+        %tmp.105 = 3;
+        %tmp.106 = mul %tmp.104 %tmp.105;
+        %tmp.107 = 5;
+        %tmp.108 = div %tmp.106 %tmp.107;
+        %tmp.109 = 15;
+        %tmp.110 = sub %tmp.108 %tmp.109;
+        symbol [ Graphics %tmp.111 121 8 16 ];
+        %tmp.111 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.112 121 17 26 ];
+        %tmp.112 = getv %tmp.111 :FONT_TINY;
+        %tmp.113 = lgetv %symbole3.7;
+        symbol [ symbole3 %tmp.113 122 8 16 ];
+        %tmp.114 = " ";
+        %tmp.115 = add %tmp.113 %tmp.114;
+        symbol [ stations %tmp.117 122 25 33 ];
+        %tmp.117 = getv ? :stations;
+        symbol [ selectedStation %tmp.119 122 34 49 ];
+        %tmp.119 = getv ? :selectedStation;
+        %tmp.120 = 2;
+        %tmp.121 = add %tmp.119 %tmp.120;
+        %tmp.122 = agetv %tmp.117 %tmp.121;
+        %tmp.123 = add %tmp.115 %tmp.122;
+        symbol [ Graphics %tmp.124 123 8 16 ];
+        %tmp.124 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.125 123 17 36 ];
+        %tmp.125 = getv %tmp.124 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.101 %tmp.102(%tmp.103, %tmp.110, %tmp.112, %tmp.123, %tmp.125);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 126 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop" ]
+        %symbole4.8 = local;
+        symbol [ symbole4 %symbole4.8 126 8 16 ];
+        %tmp.126 = "0";
+        lputv %symbole4.8 %tmp.126;
+        symbol [ symbole4 %symbole4.8 126 8 16 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 127 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_4_129_4_if_stmt:
+        symbol [ stationEnabled %tmp.128 127 8 22 ];
+        %tmp.128 = getv ? :stationEnabled;
+        symbol [ selectedStation %tmp.130 127 23 38 ];
+        %tmp.130 = getv ? :selectedStation;
+        %tmp.131 = 3;
+        %tmp.132 = add %tmp.130 %tmp.131;
+        %tmp.133 = agetv %tmp.128 %tmp.132;
+        bf %tmp.133 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_4_129_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_4_129_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_45_129_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 128 8 ]
+        %tmp.134 = "1";
+        lputv %symbole4.8 %tmp.134;
+        symbol [ symbole4 %symbole4.8 128 8 16 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_45_129_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_4_129_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_127_4_129_4_if_end:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 131 4 ]
+        %tmp.135 = lgetv %dc;
+        symbol [ dc %tmp.135 131 4 6 ];
+        symbol [ drawText %tmp.136 131 7 15 ];
+        %tmp.136 = getv function %tmp.135 :drawText;
+        %tmp.137 = lgetv %centerX.4;
+        symbol [ centerX %tmp.137 132 8 15 ];
+        %tmp.138 = lgetv %height.3;
+        symbol [ height %tmp.138 133 8 14 ];
+        %tmp.139 = 4;
+        %tmp.140 = mul %tmp.138 %tmp.139;
+        %tmp.141 = 5;
+        %tmp.142 = div %tmp.140 %tmp.141;
+        %tmp.143 = 15;
+        %tmp.144 = sub %tmp.142 %tmp.143;
+        symbol [ Graphics %tmp.145 134 8 16 ];
+        %tmp.145 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.146 134 17 26 ];
+        %tmp.146 = getv %tmp.145 :FONT_TINY;
+        %tmp.147 = lgetv %symbole4.8;
+        symbol [ symbole4 %tmp.147 135 8 16 ];
+        %tmp.148 = " ";
+        %tmp.149 = add %tmp.147 %tmp.148;
+        symbol [ stations %tmp.151 135 25 33 ];
+        %tmp.151 = getv ? :stations;
+        symbol [ selectedStation %tmp.153 135 34 49 ];
+        %tmp.153 = getv ? :selectedStation;
+        %tmp.154 = 3;
+        %tmp.155 = add %tmp.153 %tmp.154;
+        %tmp.156 = agetv %tmp.151 %tmp.155;
+        %tmp.157 = add %tmp.149 %tmp.156;
+        symbol [ Graphics %tmp.158 136 8 16 ];
+        %tmp.158 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.159 136 17 36 ];
+        %tmp.159 = getv %tmp.158 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.135 %tmp.136(%tmp.137, %tmp.144, %tmp.146, %tmp.157, %tmp.159);
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxMenuView_mc_65_40_139_4_stop:
     }
 }
 [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc"; @line = 1; ]
 <init> {
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxMenuView.mc" 9 4 ]
-    %tmp.1 = newa 16;
-    %tmp.2 = "Running 1 : 1km";
-    %tmp.3 = dup %tmp.1;
-    %tmp.4 = aputv %tmp.3 0 %tmp.2;
-    %tmp.5 = "Ski Erg";
-    %tmp.6 = dup %tmp.4;
-    %tmp.7 = aputv %tmp.6 1 %tmp.5;
-    %tmp.8 = "Running 2 : 1km";
-    %tmp.9 = dup %tmp.7;
-    %tmp.10 = aputv %tmp.9 2 %tmp.8;
-    %tmp.11 = "Sled Push";
-    %tmp.12 = dup %tmp.10;
-    %tmp.13 = aputv %tmp.12 3 %tmp.11;
-    %tmp.14 = "Running 3 : 1km";
-    %tmp.15 = dup %tmp.13;
-    %tmp.16 = aputv %tmp.15 4 %tmp.14;
-    %tmp.17 = "Sled Pull";
-    %tmp.18 = dup %tmp.16;
-    %tmp.19 = aputv %tmp.18 5 %tmp.17;
-    %tmp.20 = "Running 4 : 1km";
-    %tmp.21 = dup %tmp.19;
-    %tmp.22 = aputv %tmp.21 6 %tmp.20;
-    %tmp.23 = "Burpee Broad Jump";
-    %tmp.24 = dup %tmp.22;
-    %tmp.25 = aputv %tmp.24 7 %tmp.23;
-    %tmp.26 = "Running 5 : 1km";
-    %tmp.27 = dup %tmp.25;
-    %tmp.28 = aputv %tmp.27 8 %tmp.26;
-    %tmp.29 = "Rowing";
-    %tmp.30 = dup %tmp.28;
-    %tmp.31 = aputv %tmp.30 9 %tmp.29;
-    %tmp.32 = "Running 6 : 1km";
-    %tmp.33 = dup %tmp.31;
-    %tmp.34 = aputv %tmp.33 10 %tmp.32;
-    %tmp.35 = "Farmer's Carry";
-    %tmp.36 = dup %tmp.34;
-    %tmp.37 = aputv %tmp.36 11 %tmp.35;
-    %tmp.38 = "Running 7 : 1km";
-    %tmp.39 = dup %tmp.37;
-    %tmp.40 = aputv %tmp.39 12 %tmp.38;
-    %tmp.41 = "Sandbag Lunges";
-    %tmp.42 = dup %tmp.40;
-    %tmp.43 = aputv %tmp.42 13 %tmp.41;
-    %tmp.44 = "Running 8 : 1km";
-    %tmp.45 = dup %tmp.43;
-    %tmp.46 = aputv %tmp.45 14 %tmp.44;
-    %tmp.47 = "Wall Balls";
-    %tmp.48 = dup %tmp.46;
-    %tmp.49 = aputv %tmp.48 15 %tmp.47;
-    putv self :stations %tmp.49;
+    %tmp.160 = newa 16;
+    %tmp.161 = "Running 1 : 1km";
+    %tmp.162 = dup %tmp.160;
+    %tmp.163 = aputv %tmp.162 0 %tmp.161;
+    %tmp.164 = "Ski Erg";
+    %tmp.165 = dup %tmp.163;
+    %tmp.166 = aputv %tmp.165 1 %tmp.164;
+    %tmp.167 = "Running 2 : 1km";
+    %tmp.168 = dup %tmp.166;
+    %tmp.169 = aputv %tmp.168 2 %tmp.167;
+    %tmp.170 = "Sled Push";
+    %tmp.171 = dup %tmp.169;
+    %tmp.172 = aputv %tmp.171 3 %tmp.170;
+    %tmp.173 = "Running 3 : 1km";
+    %tmp.174 = dup %tmp.172;
+    %tmp.175 = aputv %tmp.174 4 %tmp.173;
+    %tmp.176 = "Sled Pull";
+    %tmp.177 = dup %tmp.175;
+    %tmp.178 = aputv %tmp.177 5 %tmp.176;
+    %tmp.179 = "Running 4 : 1km";
+    %tmp.180 = dup %tmp.178;
+    %tmp.181 = aputv %tmp.180 6 %tmp.179;
+    %tmp.182 = "Burpee's";
+    %tmp.183 = dup %tmp.181;
+    %tmp.184 = aputv %tmp.183 7 %tmp.182;
+    %tmp.185 = "Running 5 : 1km";
+    %tmp.186 = dup %tmp.184;
+    %tmp.187 = aputv %tmp.186 8 %tmp.185;
+    %tmp.188 = "Rowing";
+    %tmp.189 = dup %tmp.187;
+    %tmp.190 = aputv %tmp.189 9 %tmp.188;
+    %tmp.191 = "Running 6 : 1km";
+    %tmp.192 = dup %tmp.190;
+    %tmp.193 = aputv %tmp.192 10 %tmp.191;
+    %tmp.194 = "Farmer's Carry";
+    %tmp.195 = dup %tmp.193;
+    %tmp.196 = aputv %tmp.195 11 %tmp.194;
+    %tmp.197 = "Running 7 : 1km";
+    %tmp.198 = dup %tmp.196;
+    %tmp.199 = aputv %tmp.198 12 %tmp.197;
+    %tmp.200 = "Sandbag Lunges";
+    %tmp.201 = dup %tmp.199;
+    %tmp.202 = aputv %tmp.201 13 %tmp.200;
+    %tmp.203 = "Running 8 : 1km";
+    %tmp.204 = dup %tmp.202;
+    %tmp.205 = aputv %tmp.204 14 %tmp.203;
+    %tmp.206 = "Wall Balls";
+    %tmp.207 = dup %tmp.205;
+    %tmp.208 = aputv %tmp.207 15 %tmp.206;
+    putv self :stations %tmp.208;
 }

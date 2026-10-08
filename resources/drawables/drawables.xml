@@ -2,4 +2,7 @@
     <bitmap id="LauncherIcon" filename="icone.png" dithering="none" />
     <bitmap filename="fondstart.png" id="fondstart" />
     <bitmap filename="fondfin.png" id="fondfin" />
+    <bitmap filename="Fondvide.png" id="fondvide" />
+    <bitmap filename="fondpause.png" id="fondpause" />
+    <bitmap filename="fondrecap.png" id="fondrecap" />
 </drawables>

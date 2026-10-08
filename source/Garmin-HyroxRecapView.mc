@@ -38,16 +38,13 @@ var workoutStations as Array<String> = [];
 }
 //Fin fonction
     function onUpdate(dc as Dc) as Void {
-        View.onUpdate(dc);
 
+        dc.clear();         //Nettoyage de l'écran
+        View.onUpdate(dc);  
+        var bitmap = WatchUi.loadResource(Rez.Drawables.fondrecap); //Chargement du fond d'écran
+        dc.drawBitmap(0, 0, bitmap);            //Affichage du fond d'écran
         var width = dc.getWidth();
-    
 
-        dc.setColor(
-            Graphics.COLOR_BLACK,
-            Graphics.COLOR_BLACK
-        );
-        dc.clear();
 
         dc.setColor(
             Graphics.COLOR_WHITE,
@@ -61,20 +58,14 @@ var workoutStations as Array<String> = [];
        
         
         dc.drawText(
-        20,
-        y - 40,
+        width/2,
+        y - 120,
         Graphics.FONT_TINY,
-        workoutStations[i],
-        Graphics.TEXT_JUSTIFY_LEFT
+        workoutStations[i] + " : " + getStationTime(stationTimes[i]),
+        Graphics.TEXT_JUSTIFY_CENTER
     );
 
-    dc.drawText(
-        width - 20,
-        y,
-        Graphics.FONT_TINY,
-        getStationTime(stationTimes[i]),
-        Graphics.TEXT_JUSTIFY_RIGHT
-    );
+    
 }
 }
     }

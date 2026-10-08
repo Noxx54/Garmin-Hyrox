@@ -48,11 +48,11 @@ dc.setColor(
 );
 
 dc.drawText(
-    width *2/3,
-    height / 1.5,
-    Graphics.FONT_MEDIUM,
-    "Temps Total : " + getTotalTime(),
-    Graphics.TEXT_JUSTIFY_RIGHT
+    width / 2,
+    height / 2 - 10,
+    Graphics.FONT_SYSTEM_NUMBER_MILD,
+    getTotalTime(),
+    Graphics.TEXT_JUSTIFY_CENTER
 );
 
     

@@ -20,21 +20,21 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
     var nomStation = "";
     var workouttimer;
     var stations as Array<String> = [
-    "Running",
+    "Running 1",
     "Ski Erg",
-    "Running",
+    "Running 2",
     "Sled Push",
-    "Running",
+    "Running 3",
     "Sled Pull",
-    "Running",
-    "Burpee Broad Jump",
-    "Running",
+    "Running 4",
+    "Burpee's",
+    "Running 5",
     "Rowing",
-    "Running",
+    "Running 6",
     "Farmer's Carry",
-    "Running",
+    "Running 7",
     "Sandbag Lunges",
-    "Running",
+    "Running 8",
     "Wall Balls"
 ];
 
@@ -71,11 +71,13 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
     }
     //fonction qui relance le timer apres la pause
     function onShow() as Void {
+        
 
     if (workouttimer != null) {
         startWorkoutTimer();
     }
 }
+
     //Fin de fontion qui relance le timer
 
 
@@ -147,7 +149,10 @@ function buildWorkoutStations() as Void {
 
     function onUpdate(dc as Dc) as Void {
 
-        View.onUpdate(dc);
+      dc.clear();         //Nettoyage de l'écran
+        
+        var bitmap = WatchUi.loadResource(Rez.Drawables.fondvide); //Chargement du fond d'écran
+        dc.drawBitmap(0, 0, bitmap);            //Affichage du fond d'écran
 
 
         nomStation = workoutStations[currentStation];
@@ -165,13 +170,7 @@ function buildWorkoutStations() as Void {
         var width = dc.getWidth();
         var height = dc.getHeight();
 
-        dc.setColor(
-            Graphics.COLOR_BLACK,
-            Graphics.COLOR_BLACK
-        );
-
-        dc.clear();
-
+    
         dc.setColor(
             Graphics.COLOR_WHITE,
             Graphics.COLOR_TRANSPARENT
@@ -204,26 +203,58 @@ function buildWorkoutStations() as Void {
              width / 2,
             height * 4 / 5 - 15,
             Graphics.FONT_TINY,
-            "HR : " + heartRate + " BPM",
+            " ♥ " + heartRate + " BPM",
             Graphics.TEXT_JUSTIFY_CENTER
 );
-        //Affichage de la barre de progression 
-        var totalStations = workoutStations.size();
-        var progressY = height - 35;
+        // Affichage de la progression en arc en bas de l'écran
+var totalStations = workoutStations.size();
+
+var centerX = width / 2;
+var centerY = height / 2;
+
+var radius = width / 2 - 20;
+
+// Arc inférieur : de 30° à 150° autour du bas
+var startAngle = 30.0;
+var endAngle = 150.0;
 
 for (var i = 0; i < totalStations; i++) {
 
-    var x = width / 2 - ((totalStations - 1) * 10) + (i * 20);
+    var angle = endAngle - ((endAngle - startAngle) * i / (totalStations - 1));
+
+    var radians = angle * Math.PI / 180;
+
+    var x = centerX + radius * Math.cos(radians);
+    var y = centerY + radius * Math.sin(radians);
 
     if (i <= currentStation) {
-        dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_WHITE);
-        dc.fillCircle(x, progressY, 4);
+
+        dc.setColor(
+            Graphics.COLOR_YELLOW,
+            Graphics.COLOR_WHITE
+        );
+
+        dc.fillCircle(
+            x,
+            y,
+            4
+        );
+
     } else {
-        dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-        dc.drawCircle(x, progressY, 2);
+
+        dc.setColor(
+            Graphics.COLOR_WHITE,
+            Graphics.COLOR_TRANSPARENT
+        );
+
+        dc.drawCircle(
+            x,
+            y,
+            3
+        );
     }
 }
-        //Fin affichage barre
+// Fin affichage progression
         
     }
 }

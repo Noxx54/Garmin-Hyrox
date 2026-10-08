@@ -14,7 +14,7 @@ var stations as Array<String> = [
     "Running 3 : 1km",
     "Sled Pull",
     "Running 4 : 1km",
-    "Burpees",
+    "Burpee's",
     "Running 5 : 1km",
     "Rowing",
     "Running 6 : 1km",
@@ -53,7 +53,8 @@ var stationEnabled as Array<Boolean> = [
     function initialize() {
         View.initialize();
     }
-
+ 
+    
     function onLayout(dc as Dc) as Void {
         screenHeight = dc.getHeight();
     }
@@ -62,20 +63,15 @@ var stationEnabled as Array<Boolean> = [
     }
 
     function onUpdate(dc as Dc) as Void {
-
-        View.onUpdate(dc);
+        dc.clear();         //Nettoyage de l'écran
+        
+        var bitmap = WatchUi.loadResource(Rez.Drawables.fondvide); //Chargement du fond d'écran
+        dc.drawBitmap(0, 0, bitmap);            //Affichage du fond d'écran
+      
 
         var width = dc.getWidth();
         var height = dc.getHeight();
         var centerX = width / 2;
-
-        // Fond noir
-        dc.setColor(
-            Graphics.COLOR_BLACK,
-            Graphics.COLOR_BLACK
-        );
-
-        dc.clear();
 
         // --------------------------------------------------------
         // TITRE
@@ -142,6 +138,6 @@ if (stationEnabled[selectedStation]) {
         
     }
 
-    function onHide() as Void {
-    }
+    //function onHide() as Void {
+   // }
 }
