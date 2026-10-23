@@ -187,660 +187,749 @@ _home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingV
     }
     [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 73; @symbol_functiondef = [onShow,73,13,19]; ]
     function onShow() as Void {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_73_30_78_0_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 75 4 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_4_77_4_if_stmt:
-        symbol [ workouttimer %tmp.2 75 8 20 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_73_30_79_0_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 76 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_4_78_4_if_stmt:
+        symbol [ workouttimer %tmp.2 76 8 20 ];
         %tmp.2 = getv ? :workouttimer;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_4_77_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_4_77_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_30_77_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 76 8 ]
+        bf %tmp.4 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_4_78_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_4_78_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_30_78_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 77 8 ]
         %tmp.5 = self;
-        symbol [ startWorkoutTimer %tmp.6 76 8 25 ];
+        symbol [ startWorkoutTimer %tmp.6 77 8 25 ];
         %tmp.6 = getv function %tmp.5 :startWorkoutTimer;
         invoke %tmp.5 %tmp.6();
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_30_77_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_4_77_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_75_4_77_4_if_end:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_73_30_78_0_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_30_78_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_4_78_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_76_4_78_4_if_end:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_73_30_79_0_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 83; @symbol_functiondef = [getStationTime,83,13,27]; @symbol_return<0> = [Lang,83,33,37]; @symbol_return<1> = [String,83,38,44]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 85; @symbol_functiondef = [getStationTime,85,13,27]; @symbol_return<0> = [Lang,85,33,37]; @symbol_return<1> = [String,85,38,44]; ]
     function getStationTime() as Lang.String {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_83_45_93_0_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 85 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_83_45_93_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_83_45_93_0_stop" ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_85_45_95_0_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 87 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_85_45_95_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_85_45_95_0_stop" ]
         %minutes.1 = local;
-        symbol [ minutes %minutes.1 85 8 15 ];
-        symbol [ stationSeconds %tmp.2 85 18 32 ];
+        symbol [ minutes %minutes.1 87 8 15 ];
+        symbol [ stationSeconds %tmp.2 87 18 32 ];
         %tmp.2 = getv ? :stationSeconds;
         %tmp.3 = 60;
         %tmp.4 = div %tmp.2 %tmp.3;
         lputv %minutes.1 %tmp.4;
-        symbol [ minutes %minutes.1 85 8 15 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 86 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_83_45_93_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_83_45_93_0_stop" ]
+        symbol [ minutes %minutes.1 87 8 15 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 88 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_85_45_95_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_85_45_95_0_stop" ]
         %seconds.2 = local;
-        symbol [ seconds %seconds.2 86 8 15 ];
-        symbol [ stationSeconds %tmp.6 86 18 32 ];
+        symbol [ seconds %seconds.2 88 8 15 ];
+        symbol [ stationSeconds %tmp.6 88 18 32 ];
         %tmp.6 = getv ? :stationSeconds;
         %tmp.7 = 60;
         %tmp.8 = mod %tmp.6 %tmp.7;
         lputv %seconds.2 %tmp.8;
-        symbol [ seconds %seconds.2 86 8 15 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 88 4 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_4_90_4_if_stmt:
+        symbol [ seconds %seconds.2 88 8 15 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 90 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_4_92_4_if_stmt:
         %tmp.9 = lgetv %seconds.2;
-        symbol [ seconds %tmp.9 88 8 15 ];
+        symbol [ seconds %tmp.9 90 8 15 ];
         %tmp.10 = 10;
         %tmp.11 = lt %tmp.9 %tmp.10;
-        bf %tmp.11 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_4_90_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_4_90_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_22_90_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 89 8 ]
+        bf %tmp.11 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_4_92_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_4_92_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_22_92_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 91 8 ]
         %tmp.12 = lgetv %minutes.1;
-        symbol [ minutes %tmp.12 89 15 22 ];
+        symbol [ minutes %tmp.12 91 15 22 ];
         %tmp.13 = ":0";
         %tmp.14 = add %tmp.12 %tmp.13;
         %tmp.15 = lgetv %seconds.2;
-        symbol [ seconds %tmp.15 89 32 39 ];
+        symbol [ seconds %tmp.15 91 32 39 ];
         %tmp.16 = add %tmp.14 %tmp.15;
         ret %tmp.16;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_22_90_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_4_90_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_88_4_90_4_if_end:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 92 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_22_92_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_4_92_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_90_4_92_4_if_end:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 94 4 ]
         %tmp.17 = lgetv %minutes.1;
-        symbol [ minutes %tmp.17 92 11 18 ];
+        symbol [ minutes %tmp.17 94 11 18 ];
         %tmp.18 = ":";
         %tmp.19 = add %tmp.17 %tmp.18;
         %tmp.20 = lgetv %seconds.2;
-        symbol [ seconds %tmp.20 92 27 34 ];
+        symbol [ seconds %tmp.20 94 27 34 ];
         %tmp.21 = add %tmp.19 %tmp.20;
         ret %tmp.21;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_83_45_93_0_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_85_45_95_0_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 96; @symbol_functiondef = [getTotalTime,96,11,23]; @symbol_return<0> = [Lang,96,29,33]; @symbol_return<1> = [String,96,34,40]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 98; @symbol_functiondef = [getTotalTime,98,11,23]; @symbol_return<0> = [Lang,98,29,33]; @symbol_return<1> = [String,98,34,40]; ]
     function getTotalTime() as Lang.String {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_96_41_106_0_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 98 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_96_41_106_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_96_41_106_0_stop" ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_98_41_108_0_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 100 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_98_41_108_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_98_41_108_0_stop" ]
         %minutes.1 = local;
-        symbol [ minutes %minutes.1 98 8 15 ];
-        symbol [ totalSeconds %tmp.2 98 18 30 ];
+        symbol [ minutes %minutes.1 100 8 15 ];
+        symbol [ totalSeconds %tmp.2 100 18 30 ];
         %tmp.2 = getv ? :totalSeconds;
         %tmp.3 = 60;
         %tmp.4 = div %tmp.2 %tmp.3;
         lputv %minutes.1 %tmp.4;
-        symbol [ minutes %minutes.1 98 8 15 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 99 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_96_41_106_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_96_41_106_0_stop" ]
+        symbol [ minutes %minutes.1 100 8 15 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 101 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_98_41_108_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_98_41_108_0_stop" ]
         %seconds.2 = local;
-        symbol [ seconds %seconds.2 99 8 15 ];
-        symbol [ totalSeconds %tmp.6 99 18 30 ];
+        symbol [ seconds %seconds.2 101 8 15 ];
+        symbol [ totalSeconds %tmp.6 101 18 30 ];
         %tmp.6 = getv ? :totalSeconds;
         %tmp.7 = 60;
         %tmp.8 = mod %tmp.6 %tmp.7;
         lputv %seconds.2 %tmp.8;
-        symbol [ seconds %seconds.2 99 8 15 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 101 4 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_4_103_4_if_stmt:
+        symbol [ seconds %seconds.2 101 8 15 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 103 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_4_105_4_if_stmt:
         %tmp.9 = lgetv %seconds.2;
-        symbol [ seconds %tmp.9 101 8 15 ];
+        symbol [ seconds %tmp.9 103 8 15 ];
         %tmp.10 = 10;
         %tmp.11 = lt %tmp.9 %tmp.10;
-        bf %tmp.11 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_4_103_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_4_103_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_22_103_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 102 8 ]
+        bf %tmp.11 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_4_105_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_4_105_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_22_105_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 104 8 ]
         %tmp.12 = lgetv %minutes.1;
-        symbol [ minutes %tmp.12 102 15 22 ];
+        symbol [ minutes %tmp.12 104 15 22 ];
         %tmp.13 = ":0";
         %tmp.14 = add %tmp.12 %tmp.13;
         %tmp.15 = lgetv %seconds.2;
-        symbol [ seconds %tmp.15 102 32 39 ];
+        symbol [ seconds %tmp.15 104 32 39 ];
         %tmp.16 = add %tmp.14 %tmp.15;
         ret %tmp.16;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_22_103_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_4_103_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_101_4_103_4_if_end:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 105 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_22_105_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_4_105_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_103_4_105_4_if_end:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 107 4 ]
         %tmp.17 = lgetv %minutes.1;
-        symbol [ minutes %tmp.17 105 11 18 ];
+        symbol [ minutes %tmp.17 107 11 18 ];
         %tmp.18 = ":";
         %tmp.19 = add %tmp.17 %tmp.18;
         %tmp.20 = lgetv %seconds.2;
-        symbol [ seconds %tmp.20 105 27 34 ];
+        symbol [ seconds %tmp.20 107 27 34 ];
         %tmp.21 = add %tmp.19 %tmp.20;
         ret %tmp.21;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_96_41_106_0_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_98_41_108_0_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 109; @symbol_functiondef = [startActivity,109,13,26]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 111; @symbol_functiondef = [startActivity,111,13,26]; ]
     function startActivity() as Void {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_109_37_132_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 110 8 ]
-        symbol [ ActivityRecording %tmp.1 110 26 43 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_111_37_134_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 112 8 ]
+        symbol [ ActivityRecording %tmp.1 112 26 43 ];
         %tmp.1 = getm $.Toybox.ActivityRecording;
-        symbol [ createSession %tmp.2 110 44 57 ];
+        symbol [ createSession %tmp.2 112 44 57 ];
         %tmp.2 = getv function %tmp.1 :createSession;
         %tmp.3 = newd 2;
         %tmp.5 = const :name;
-        symbol [ name %tmp.5 111 9 13 const ];
+        symbol [ name %tmp.5 113 9 13 const ];
         %tmp.6 = "HYROX";
         %tmp.7 = dup %tmp.3;
         %tmp.8 = aputv %tmp.7 %tmp.5 %tmp.6;
         %tmp.10 = const :sport;
-        symbol [ sport %tmp.10 112 9 14 const ];
-        symbol [ Activity %tmp.11 112 18 26 ];
+        symbol [ sport %tmp.10 114 9 14 const ];
+        symbol [ Activity %tmp.11 114 18 26 ];
         %tmp.11 = getm $.Toybox.Activity;
-        symbol [ SPORT_GENERIC %tmp.12 112 27 40 ];
+        symbol [ SPORT_GENERIC %tmp.12 114 27 40 ];
         %tmp.12 = getv %tmp.11 :SPORT_GENERIC;
         %tmp.13 = dup %tmp.8;
         %tmp.14 = aputv %tmp.13 %tmp.10 %tmp.12;
         %tmp.15 = invoke %tmp.1 %tmp.2(%tmp.14);
-        symbol [ activitySession ? 110 8 23 ];
+        symbol [ activitySession ? 112 8 23 ];
         putv self :activitySession %tmp.15;
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 117 4 ]
-        symbol [ activitySession %tmp.17 117 19 34 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 119 4 ]
+        symbol [ activitySession %tmp.17 119 19 34 ];
         %tmp.17 = getv ? :activitySession;
-        symbol [ createField %tmp.18 117 35 46 ];
+        symbol [ createField %tmp.18 119 35 46 ];
         %tmp.18 = getv function %tmp.17 :createField;
         %tmp.19 = "MODE";
         %tmp.20 = 0;
-        symbol [ FitContributor %tmp.21 120 4 18 ];
+        symbol [ FitContributor %tmp.21 122 4 18 ];
         %tmp.21 = getm $.Toybox.FitContributor;
-        symbol [ DATA_TYPE_UINT8 %tmp.22 120 19 34 ];
+        symbol [ DATA_TYPE_UINT8 %tmp.22 122 19 34 ];
         %tmp.22 = getv %tmp.21 :DATA_TYPE_UINT8;
         %tmp.23 = newd 4;
         %tmp.25 = const :count;
-        symbol [ count %tmp.25 122 9 14 const ];
+        symbol [ count %tmp.25 124 9 14 const ];
         %tmp.26 = 1;
         %tmp.27 = dup %tmp.23;
         %tmp.28 = aputv %tmp.27 %tmp.25 %tmp.26;
         %tmp.30 = const :mesgType;
-        symbol [ mesgType %tmp.30 123 9 17 const ];
-        symbol [ FitContributor %tmp.31 123 21 35 ];
+        symbol [ mesgType %tmp.30 125 9 17 const ];
+        symbol [ FitContributor %tmp.31 125 21 35 ];
         %tmp.31 = getm $.Toybox.FitContributor;
-        symbol [ MESG_TYPE_LAP %tmp.32 123 36 49 ];
+        symbol [ MESG_TYPE_LAP %tmp.32 125 36 49 ];
         %tmp.32 = getv %tmp.31 :MESG_TYPE_LAP;
         %tmp.33 = dup %tmp.28;
         %tmp.34 = aputv %tmp.33 %tmp.30 %tmp.32;
         %tmp.36 = const :units;
-        symbol [ units %tmp.36 124 9 14 const ];
+        symbol [ units %tmp.36 126 9 14 const ];
         %tmp.37 = "";
         %tmp.38 = dup %tmp.34;
         %tmp.39 = aputv %tmp.38 %tmp.36 %tmp.37;
         %tmp.41 = const :nativeNum;
-        symbol [ nativeNum %tmp.41 125 9 18 const ];
+        symbol [ nativeNum %tmp.41 127 9 18 const ];
         %tmp.42 = 0;
         %tmp.43 = dup %tmp.39;
         %tmp.44 = aputv %tmp.43 %tmp.41 %tmp.42;
         %tmp.45 = invoke %tmp.17 %tmp.18(%tmp.19, %tmp.20, %tmp.22, %tmp.44);
-        symbol [ lapModeField ? 117 4 16 ];
+        symbol [ lapModeField ? 119 4 16 ];
         putv self :lapModeField %tmp.45;
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 131 4 ]
-        symbol [ activitySession %tmp.47 131 4 19 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 133 4 ]
+        symbol [ activitySession %tmp.47 133 4 19 ];
         %tmp.47 = getv ? :activitySession;
-        symbol [ start %tmp.48 131 20 25 ];
+        symbol [ start %tmp.48 133 20 25 ];
         %tmp.48 = getv function %tmp.47 :start;
         invoke %tmp.47 %tmp.48();
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_109_37_132_4_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_111_37_134_4_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 136; @symbol_functiondef = [buildWorkoutStations,136,9,29]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 138; @symbol_functiondef = [buildWorkoutStations,138,9,29]; ]
     function buildWorkoutStations() as Void {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_136_40_145_0_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 138 4 ]
-        %tmp.1 = newa 0;
-        symbol [ workoutStations ? 138 4 19 ];
-        putv self :workoutStations %tmp.1;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_138_40_147_0_start:
 [ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 140 4 ]
-        for @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_test @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_incr @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_init:
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_begin" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_end" ]
+        %tmp.1 = newa 0;
+        symbol [ workoutStations ? 140 4 19 ];
+        putv self :workoutStations %tmp.1;
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 142 4 ]
+        for @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_test @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_incr @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_init:
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_begin" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_end" ]
         %i.1 = local;
-        symbol [ i %i.1 140 13 14 ];
+        symbol [ i %i.1 142 13 14 ];
         %tmp.2 = 0;
         lputv %i.1 %tmp.2;
-        symbol [ i %i.1 140 13 14 ];
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_test:
+        symbol [ i %i.1 142 13 14 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_test:
         %tmp.3 = lgetv %i.1;
-        symbol [ i %tmp.3 140 20 21 ];
-        symbol [ stations %tmp.5 140 24 32 ];
+        symbol [ i %tmp.3 142 20 21 ];
+        symbol [ stations %tmp.5 142 24 32 ];
         %tmp.5 = getv ? :stations;
-        symbol [ size %tmp.6 140 33 37 ];
+        symbol [ size %tmp.6 142 33 37 ];
         %tmp.6 = getv function %tmp.5 :size;
         %tmp.7 = invoke %tmp.5 %tmp.6();
         %tmp.8 = lt %tmp.3 %tmp.7;
-        bf %tmp.8 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_begin:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_46_144_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 141 8 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_8_143_8_if_stmt:
-        symbol [ enabledStations %tmp.10 141 12 27 ];
+        bf %tmp.8 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_begin:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_46_146_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 143 8 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_8_145_8_if_stmt:
+        symbol [ enabledStations %tmp.10 143 12 27 ];
         %tmp.10 = getv ? :enabledStations;
         %tmp.11 = lgetv %i.1;
-        symbol [ i %tmp.11 141 28 29 ];
+        symbol [ i %tmp.11 143 28 29 ];
         %tmp.12 = agetv %tmp.10 %tmp.11;
-        bf %tmp.12 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_8_143_8_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_8_143_8_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_32_143_8_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 142 12 ]
-        symbol [ workoutStations %tmp.14 142 12 27 ];
+        bf %tmp.12 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_8_145_8_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_8_145_8_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_32_145_8_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 144 12 ]
+        symbol [ workoutStations %tmp.14 144 12 27 ];
         %tmp.14 = getv ? :workoutStations;
-        symbol [ add %tmp.15 142 28 31 ];
+        symbol [ add %tmp.15 144 28 31 ];
         %tmp.15 = getv function %tmp.14 :add;
-        symbol [ stations %tmp.17 142 32 40 ];
+        symbol [ stations %tmp.17 144 32 40 ];
         %tmp.17 = getv ? :stations;
         %tmp.18 = lgetv %i.1;
-        symbol [ i %tmp.18 142 41 42 ];
+        symbol [ i %tmp.18 144 41 42 ];
         %tmp.19 = agetv %tmp.17 %tmp.18;
         invoke %tmp.14 %tmp.15(%tmp.19);
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_32_143_8_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_8_143_8_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_141_8_143_8_if_end:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_46_144_4_stop:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_incr:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 140 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_32_145_8_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_8_145_8_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_143_8_145_8_if_end:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_46_146_4_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_incr:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 142 ]
         %tmp.22 = lgetv %i.1;
-        symbol [ i %tmp.22 140 41 42 ];
+        symbol [ i %tmp.22 142 41 42 ];
         %tmp.23 = add %tmp.22 1;
         lputv %i.1 %tmp.23;
-        symbol [ i %i.1 140 41 42 ];
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_test;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_140_4_144_4_for_end:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_136_40_145_0_stop:
+        symbol [ i %i.1 142 41 42 ];
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_test;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_142_4_146_4_for_end:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_138_40_147_0_stop:
     }
-    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 148; @symbol_functiondef = [onUpdate,148,13,21]; @symbol_param<0> = [dc,148,22,24]; @symbol_param<0>_type<0> = [Dc,148,28,30]; ]
+    [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 150; @symbol_functiondef = [onUpdate,150,13,21]; @symbol_param<0> = [dc,150,22,24]; @symbol_param<0>_type<0> = [Dc,150,28,30]; ]
     function onUpdate(dc as Dc) as Void {
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 150 6 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 152 6 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 150 6 8 ];
-        symbol [ clear %tmp.2 150 9 14 ];
+        symbol [ dc %tmp.1 152 6 8 ];
+        symbol [ clear %tmp.2 152 9 14 ];
         %tmp.2 = getv function %tmp.1 :clear;
         invoke %tmp.1 %tmp.2();
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 152 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop" ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 154 8 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
         %bitmap.1 = local;
-        symbol [ bitmap %bitmap.1 152 12 18 ];
-        symbol [ WatchUi %tmp.3 152 21 28 ];
+        symbol [ bitmap %bitmap.1 154 12 18 ];
+        symbol [ WatchUi %tmp.3 154 21 28 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.4 152 29 41 ];
+        symbol [ loadResource %tmp.4 154 29 41 ];
         %tmp.4 = getv function %tmp.3 :loadResource;
-        symbol [ Rez %tmp.6 152 42 45 ];
+        symbol [ Rez %tmp.6 154 42 45 ];
         %tmp.6 = getv ? :Rez;
-        symbol [ Drawables %tmp.7 152 46 55 ];
+        symbol [ Drawables %tmp.7 154 46 55 ];
         %tmp.7 = getv %tmp.6 :Drawables;
-        symbol [ fondvide %tmp.8 152 56 64 ];
+        symbol [ fondvide %tmp.8 154 56 64 ];
         %tmp.8 = getv %tmp.7 :fondvide;
         %tmp.9 = invoke %tmp.3 %tmp.4(%tmp.8);
         lputv %bitmap.1 %tmp.9;
-        symbol [ bitmap %bitmap.1 152 12 18 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 153 8 ]
+        symbol [ bitmap %bitmap.1 154 12 18 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 155 8 ]
         %tmp.10 = lgetv %dc;
-        symbol [ dc %tmp.10 153 8 10 ];
-        symbol [ drawBitmap %tmp.11 153 11 21 ];
+        symbol [ dc %tmp.10 155 8 10 ];
+        symbol [ drawBitmap %tmp.11 155 11 21 ];
         %tmp.11 = getv function %tmp.10 :drawBitmap;
         %tmp.12 = 0;
         %tmp.13 = 0;
         %tmp.14 = lgetv %bitmap.1;
-        symbol [ bitmap %tmp.14 153 28 34 ];
+        symbol [ bitmap %tmp.14 155 28 34 ];
         invoke %tmp.10 %tmp.11(%tmp.12, %tmp.13, %tmp.14);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 156 8 ]
-        symbol [ workoutStations %tmp.16 156 21 36 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 158 8 ]
+        symbol [ workoutStations %tmp.16 158 21 36 ];
         %tmp.16 = getv ? :workoutStations;
-        symbol [ currentStation %tmp.18 156 37 51 ];
+        symbol [ currentStation %tmp.18 158 37 51 ];
         %tmp.18 = getv ? :currentStation;
         %tmp.19 = agetv %tmp.16 %tmp.18;
-        symbol [ nomStation ? 156 8 18 ];
+        symbol [ nomStation ? 158 8 18 ];
         putv self :nomStation %tmp.19;
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 159 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop" ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 161 8 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
         %info.2 = local;
-        symbol [ info %info.2 159 12 16 ];
-        symbol [ Activity %tmp.20 159 19 27 ];
+        symbol [ info %info.2 161 12 16 ];
+        symbol [ Activity %tmp.20 161 19 27 ];
         %tmp.20 = getm $.Toybox.Activity;
-        symbol [ getActivityInfo %tmp.21 159 28 43 ];
+        symbol [ getActivityInfo %tmp.21 161 28 43 ];
         %tmp.21 = getv function %tmp.20 :getActivityInfo;
         %tmp.22 = invoke %tmp.20 %tmp.21();
         lputv %info.2 %tmp.22;
-        symbol [ info %info.2 159 12 16 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 161 8 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_8_165_8_if_stmt:
+        symbol [ info %info.2 161 12 16 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 163 8 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_8_167_8_if_stmt:
         %tmp.23 = lgetv %info.2;
-        symbol [ info %tmp.23 161 12 16 ];
-        symbol [ currentHeartRate %tmp.24 161 17 33 ];
+        symbol [ info %tmp.23 163 12 16 ];
+        symbol [ currentHeartRate %tmp.24 163 17 33 ];
         %tmp.24 = getv %tmp.23 :currentHeartRate;
         %tmp.25 = null;
         %tmp.26 = ne %tmp.24 %tmp.25;
-        bf %tmp.26 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_8_165_8_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_8_165_8_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_43_165_8_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 162 8 ]
+        bf %tmp.26 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_8_167_8_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_8_167_8_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_43_167_8_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 164 8 ]
         %tmp.27 = lgetv %info.2;
-        symbol [ info %tmp.27 162 20 24 ];
-        symbol [ currentHeartRate %tmp.28 162 25 41 ];
+        symbol [ info %tmp.27 164 20 24 ];
+        symbol [ currentHeartRate %tmp.28 164 25 41 ];
         %tmp.28 = getv %tmp.27 :currentHeartRate;
-        symbol [ heartRate ? 162 8 17 ];
+        symbol [ heartRate ? 164 8 17 ];
         putv self :heartRate %tmp.28;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_43_165_8_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_8_165_8_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_161_8_165_8_if_end:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 168 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop" ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_43_167_8_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_8_167_8_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_163_8_167_8_if_end:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 170 8 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
         %width.3 = local;
-        symbol [ width %width.3 168 12 17 ];
+        symbol [ width %width.3 170 12 17 ];
         %tmp.29 = lgetv %dc;
-        symbol [ dc %tmp.29 168 20 22 ];
-        symbol [ getWidth %tmp.30 168 23 31 ];
+        symbol [ dc %tmp.29 170 20 22 ];
+        symbol [ getWidth %tmp.30 170 23 31 ];
         %tmp.30 = getv function %tmp.29 :getWidth;
         %tmp.31 = invoke %tmp.29 %tmp.30();
         lputv %width.3 %tmp.31;
-        symbol [ width %width.3 168 12 17 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 169 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop" ]
+        symbol [ width %width.3 170 12 17 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 171 8 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
         %height.4 = local;
-        symbol [ height %height.4 169 12 18 ];
+        symbol [ height %height.4 171 12 18 ];
         %tmp.32 = lgetv %dc;
-        symbol [ dc %tmp.32 169 21 23 ];
-        symbol [ getHeight %tmp.33 169 24 33 ];
+        symbol [ dc %tmp.32 171 21 23 ];
+        symbol [ getHeight %tmp.33 171 24 33 ];
         %tmp.33 = getv function %tmp.32 :getHeight;
         %tmp.34 = invoke %tmp.32 %tmp.33();
         lputv %height.4 %tmp.34;
-        symbol [ height %height.4 169 12 18 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 172 8 ]
+        symbol [ height %height.4 171 12 18 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 174 8 ]
         %tmp.35 = lgetv %dc;
-        symbol [ dc %tmp.35 172 8 10 ];
-        symbol [ setColor %tmp.36 172 11 19 ];
+        symbol [ dc %tmp.35 174 8 10 ];
+        symbol [ setColor %tmp.36 174 11 19 ];
         %tmp.36 = getv function %tmp.35 :setColor;
-        symbol [ Graphics %tmp.37 173 12 20 ];
+        symbol [ Graphics %tmp.37 175 12 20 ];
         %tmp.37 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.38 173 21 32 ];
+        symbol [ COLOR_WHITE %tmp.38 175 21 32 ];
         %tmp.38 = getv %tmp.37 :COLOR_WHITE;
-        symbol [ Graphics %tmp.39 174 12 20 ];
+        symbol [ Graphics %tmp.39 176 12 20 ];
         %tmp.39 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.40 174 21 38 ];
+        symbol [ COLOR_TRANSPARENT %tmp.40 176 21 38 ];
         %tmp.40 = getv %tmp.39 :COLOR_TRANSPARENT;
         invoke %tmp.35 %tmp.36(%tmp.38, %tmp.40);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 176 8 ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 178 8 ]
         %tmp.41 = lgetv %dc;
-        symbol [ dc %tmp.41 176 8 10 ];
-        symbol [ drawText %tmp.42 176 11 19 ];
+        symbol [ dc %tmp.41 178 8 10 ];
+        symbol [ drawText %tmp.42 178 11 19 ];
         %tmp.42 = getv function %tmp.41 :drawText;
         %tmp.43 = lgetv %width.3;
-        symbol [ width %tmp.43 177 12 17 ];
+        symbol [ width %tmp.43 179 12 17 ];
         %tmp.44 = 2;
         %tmp.45 = div %tmp.43 %tmp.44;
         %tmp.46 = lgetv %height.4;
-        symbol [ height %tmp.46 178 12 18 ];
+        symbol [ height %tmp.46 180 12 18 ];
         %tmp.47 = 5;
         %tmp.48 = div %tmp.46 %tmp.47;
         %tmp.49 = 15;
         %tmp.50 = sub %tmp.48 %tmp.49;
-        symbol [ Graphics %tmp.51 179 12 20 ];
+        symbol [ Graphics %tmp.51 181 12 20 ];
         %tmp.51 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.52 179 21 30 ];
+        symbol [ FONT_TINY %tmp.52 181 21 30 ];
         %tmp.52 = getv %tmp.51 :FONT_TINY;
         %tmp.53 = "Temps total : ";
         %tmp.54 = self;
-        symbol [ getTotalTime %tmp.55 180 30 42 ];
+        symbol [ getTotalTime %tmp.55 182 30 42 ];
         %tmp.55 = getv function %tmp.54 :getTotalTime;
         %tmp.56 = invoke %tmp.54 %tmp.55();
         %tmp.57 = add %tmp.53 %tmp.56;
-        symbol [ Graphics %tmp.58 181 14 22 ];
+        symbol [ Graphics %tmp.58 183 14 22 ];
         %tmp.58 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.59 181 23 42 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.59 183 23 42 ];
         %tmp.59 = getv %tmp.58 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.41 %tmp.42(%tmp.45, %tmp.50, %tmp.52, %tmp.57, %tmp.59);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 183 8 ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 185 8 ]
         %tmp.60 = lgetv %dc;
-        symbol [ dc %tmp.60 183 8 10 ];
-        symbol [ drawText %tmp.61 183 11 19 ];
+        symbol [ dc %tmp.60 185 8 10 ];
+        symbol [ drawText %tmp.61 185 11 19 ];
         %tmp.61 = getv function %tmp.60 :drawText;
         %tmp.62 = lgetv %width.3;
-        symbol [ width %tmp.62 184 12 17 ];
+        symbol [ width %tmp.62 186 12 17 ];
         %tmp.63 = 2;
         %tmp.64 = div %tmp.62 %tmp.63;
         %tmp.65 = lgetv %height.4;
-        symbol [ height %tmp.65 185 12 18 ];
+        symbol [ height %tmp.65 187 12 18 ];
         %tmp.66 = 2;
         %tmp.67 = mul %tmp.65 %tmp.66;
         %tmp.68 = 5;
         %tmp.69 = div %tmp.67 %tmp.68;
         %tmp.70 = 15;
         %tmp.71 = sub %tmp.69 %tmp.70;
-        symbol [ Graphics %tmp.72 186 12 20 ];
+        symbol [ Graphics %tmp.72 188 12 20 ];
         %tmp.72 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.73 186 21 30 ];
+        symbol [ FONT_TINY %tmp.73 188 21 30 ];
         %tmp.73 = getv %tmp.72 :FONT_TINY;
         %tmp.74 = "Station: ";
-        symbol [ currentStation %tmp.76 187 27 41 ];
+        symbol [ currentStation %tmp.76 189 27 41 ];
         %tmp.76 = getv ? :currentStation;
         %tmp.77 = 1;
         %tmp.78 = add %tmp.76 %tmp.77;
         %tmp.79 = add %tmp.74 %tmp.78;
         %tmp.80 = " / ";
         %tmp.81 = add %tmp.79 %tmp.80;
-        symbol [ workoutStations %tmp.83 187 56 71 ];
+        symbol [ workoutStations %tmp.83 189 56 71 ];
         %tmp.83 = getv ? :workoutStations;
-        symbol [ size %tmp.84 187 72 76 ];
+        symbol [ size %tmp.84 189 72 76 ];
         %tmp.84 = getv function %tmp.83 :size;
         %tmp.85 = invoke %tmp.83 %tmp.84();
         %tmp.86 = add %tmp.81 %tmp.85;
         %tmp.87 = " ";
         %tmp.88 = add %tmp.86 %tmp.87;
-        symbol [ nomStation %tmp.90 187 87 97 ];
+        symbol [ nomStation %tmp.90 189 87 97 ];
         %tmp.90 = getv ? :nomStation;
         %tmp.91 = add %tmp.88 %tmp.90;
-        symbol [ Graphics %tmp.92 188 12 20 ];
+        symbol [ Graphics %tmp.92 190 12 20 ];
         %tmp.92 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.93 188 21 40 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.93 190 21 40 ];
         %tmp.93 = getv %tmp.92 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.60 %tmp.61(%tmp.64, %tmp.71, %tmp.73, %tmp.91, %tmp.93);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 192 8 ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 194 8 ]
         %tmp.94 = lgetv %dc;
-        symbol [ dc %tmp.94 192 8 10 ];
-        symbol [ drawText %tmp.95 192 11 19 ];
+        symbol [ dc %tmp.94 194 8 10 ];
+        symbol [ drawText %tmp.95 194 11 19 ];
         %tmp.95 = getv function %tmp.94 :drawText;
         %tmp.96 = lgetv %width.3;
-        symbol [ width %tmp.96 193 12 17 ];
+        symbol [ width %tmp.96 195 12 17 ];
         %tmp.97 = 2;
         %tmp.98 = div %tmp.96 %tmp.97;
         %tmp.99 = lgetv %height.4;
-        symbol [ height %tmp.99 194 12 18 ];
+        symbol [ height %tmp.99 196 12 18 ];
         %tmp.100 = 3;
         %tmp.101 = mul %tmp.99 %tmp.100;
         %tmp.102 = 5;
         %tmp.103 = div %tmp.101 %tmp.102;
         %tmp.104 = 15;
         %tmp.105 = sub %tmp.103 %tmp.104;
-        symbol [ Graphics %tmp.106 195 12 20 ];
+        symbol [ Graphics %tmp.106 197 12 20 ];
         %tmp.106 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.107 195 21 30 ];
+        symbol [ FONT_TINY %tmp.107 197 21 30 ];
         %tmp.107 = getv %tmp.106 :FONT_TINY;
         %tmp.108 = "Temps Station : ";
         %tmp.109 = self;
-        symbol [ getStationTime %tmp.110 196 32 46 ];
+        symbol [ getStationTime %tmp.110 198 32 46 ];
         %tmp.110 = getv function %tmp.109 :getStationTime;
         %tmp.111 = invoke %tmp.109 %tmp.110();
         %tmp.112 = add %tmp.108 %tmp.111;
-        symbol [ Graphics %tmp.113 197 14 22 ];
+        symbol [ Graphics %tmp.113 199 14 22 ];
         %tmp.113 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.114 197 23 42 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.114 199 23 42 ];
         %tmp.114 = getv %tmp.113 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.94 %tmp.95(%tmp.98, %tmp.105, %tmp.107, %tmp.112, %tmp.114);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 200 8 ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 202 8 ]
         %tmp.115 = lgetv %dc;
-        symbol [ dc %tmp.115 200 8 10 ];
-        symbol [ drawText %tmp.116 200 11 19 ];
+        symbol [ dc %tmp.115 202 8 10 ];
+        symbol [ drawText %tmp.116 202 11 19 ];
         %tmp.116 = getv function %tmp.115 :drawText;
         %tmp.117 = lgetv %width.3;
-        symbol [ width %tmp.117 201 13 18 ];
+        symbol [ width %tmp.117 203 13 18 ];
         %tmp.118 = 2;
         %tmp.119 = div %tmp.117 %tmp.118;
         %tmp.120 = lgetv %height.4;
-        symbol [ height %tmp.120 202 12 18 ];
+        symbol [ height %tmp.120 204 12 18 ];
         %tmp.121 = 4;
         %tmp.122 = mul %tmp.120 %tmp.121;
         %tmp.123 = 5;
         %tmp.124 = div %tmp.122 %tmp.123;
         %tmp.125 = 15;
         %tmp.126 = sub %tmp.124 %tmp.125;
-        symbol [ Graphics %tmp.127 203 12 20 ];
+        symbol [ Graphics %tmp.127 205 12 20 ];
         %tmp.127 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.128 203 21 30 ];
+        symbol [ FONT_TINY %tmp.128 205 21 30 ];
         %tmp.128 = getv %tmp.127 :FONT_TINY;
-        %tmp.129 = "HR : ";
-        symbol [ heartRate %tmp.131 204 22 31 ];
+        %tmp.129 = " ♥ ";
+        symbol [ heartRate %tmp.131 206 20 29 ];
         %tmp.131 = getv ? :heartRate;
         %tmp.132 = add %tmp.129 %tmp.131;
         %tmp.133 = " BPM";
         %tmp.134 = add %tmp.132 %tmp.133;
-        symbol [ Graphics %tmp.135 205 12 20 ];
+        symbol [ Graphics %tmp.135 207 12 20 ];
         %tmp.135 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.136 205 21 40 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.136 207 21 40 ];
         %tmp.136 = getv %tmp.135 :TEXT_JUSTIFY_CENTER;
         invoke %tmp.115 %tmp.116(%tmp.119, %tmp.126, %tmp.128, %tmp.134, %tmp.136);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 208 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop" ]
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 210 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
         %totalStations.5 = local;
-        symbol [ totalStations %totalStations.5 208 12 25 ];
-        symbol [ workoutStations %tmp.138 208 28 43 ];
+        symbol [ totalStations %totalStations.5 210 4 17 ];
+        symbol [ workoutStations %tmp.138 210 20 35 ];
         %tmp.138 = getv ? :workoutStations;
-        symbol [ size %tmp.139 208 44 48 ];
+        symbol [ size %tmp.139 210 36 40 ];
         %tmp.139 = getv function %tmp.138 :size;
         %tmp.140 = invoke %tmp.138 %tmp.139();
         lputv %totalStations.5 %tmp.140;
-        symbol [ totalStations %totalStations.5 208 12 25 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 209 8 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop" ]
-        %progressY.6 = local;
-        symbol [ progressY %progressY.6 209 12 21 ];
-        %tmp.141 = lgetv %height.4;
-        symbol [ height %tmp.141 209 24 30 ];
-        %tmp.142 = 35;
-        %tmp.143 = sub %tmp.141 %tmp.142;
-        lputv %progressY.6 %tmp.143;
-        symbol [ progressY %progressY.6 209 12 21 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 211 0 ]
-        for @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_test @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_incr @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_init:
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_begin" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_end" ]
-        %i.7 = local;
-        symbol [ i %i.7 211 9 10 ];
-        %tmp.144 = 0;
-        lputv %i.7 %tmp.144;
-        symbol [ i %i.7 211 9 10 ];
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_test:
-        %tmp.145 = lgetv %i.7;
-        symbol [ i %tmp.145 211 16 17 ];
-        %tmp.146 = lgetv %totalStations.5;
-        symbol [ totalStations %tmp.146 211 20 33 ];
-        %tmp.147 = lt %tmp.145 %tmp.146;
-        bf %tmp.147 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_begin:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_40_222_0_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 213 4 ]
-        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_40_222_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_40_222_0_stop" ]
-        %x.8 = local;
-        symbol [ x %x.8 213 8 9 ];
-        %tmp.148 = lgetv %width.3;
-        symbol [ width %tmp.148 213 12 17 ];
-        %tmp.149 = 2;
-        %tmp.150 = div %tmp.148 %tmp.149;
-        %tmp.151 = lgetv %totalStations.5;
-        symbol [ totalStations %tmp.151 213 26 39 ];
-        %tmp.152 = 1;
-        %tmp.153 = sub %tmp.151 %tmp.152;
-        %tmp.154 = 10;
-        %tmp.155 = mul %tmp.153 %tmp.154;
-        %tmp.156 = sub %tmp.150 %tmp.155;
-        %tmp.157 = lgetv %i.7;
-        symbol [ i %tmp.157 213 54 55 ];
-        %tmp.158 = 20;
-        %tmp.159 = mul %tmp.157 %tmp.158;
-        %tmp.160 = add %tmp.156 %tmp.159;
-        lputv %x.8 %tmp.160;
-        symbol [ x %x.8 213 8 9 ];
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 215 4 ]
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_4_221_4_if_stmt:
-        %tmp.161 = lgetv %i.7;
-        symbol [ i %tmp.161 215 8 9 ];
-        symbol [ currentStation %tmp.163 215 13 27 ];
-        %tmp.163 = getv ? :currentStation;
-        %tmp.164 = lte %tmp.161 %tmp.163;
-        bf %tmp.164 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_4_221_4_if_else_false;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_4_221_4_if_true:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_29_218_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 216 8 ]
-        %tmp.165 = lgetv %dc;
-        symbol [ dc %tmp.165 216 8 10 ];
-        symbol [ setColor %tmp.166 216 11 19 ];
-        %tmp.166 = getv function %tmp.165 :setColor;
-        symbol [ Graphics %tmp.167 216 20 28 ];
-        %tmp.167 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.168 216 29 40 ];
-        %tmp.168 = getv %tmp.167 :COLOR_WHITE;
-        symbol [ Graphics %tmp.169 216 42 50 ];
-        %tmp.169 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.170 216 51 62 ];
-        %tmp.170 = getv %tmp.169 :COLOR_WHITE;
-        invoke %tmp.165 %tmp.166(%tmp.168, %tmp.170);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 217 8 ]
-        %tmp.171 = lgetv %dc;
-        symbol [ dc %tmp.171 217 8 10 ];
-        symbol [ fillCircle %tmp.172 217 11 21 ];
-        %tmp.172 = getv function %tmp.171 :fillCircle;
-        %tmp.173 = lgetv %x.8;
-        symbol [ x %tmp.173 217 22 23 ];
-        %tmp.174 = lgetv %progressY.6;
-        symbol [ progressY %tmp.174 217 25 34 ];
-        %tmp.175 = 4;
-        invoke %tmp.171 %tmp.172(%tmp.173, %tmp.174, %tmp.175);
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_29_218_4_stop:
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_4_221_4_if_end;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_4_221_4_if_else_false:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_218_11_221_4_start:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 219 8 ]
-        %tmp.176 = lgetv %dc;
-        symbol [ dc %tmp.176 219 8 10 ];
-        symbol [ setColor %tmp.177 219 11 19 ];
-        %tmp.177 = getv function %tmp.176 :setColor;
-        symbol [ Graphics %tmp.178 219 20 28 ];
-        %tmp.178 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.179 219 29 40 ];
-        %tmp.179 = getv %tmp.178 :COLOR_WHITE;
-        symbol [ Graphics %tmp.180 219 42 50 ];
-        %tmp.180 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.181 219 51 68 ];
-        %tmp.181 = getv %tmp.180 :COLOR_TRANSPARENT;
-        invoke %tmp.176 %tmp.177(%tmp.179, %tmp.181);
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 220 8 ]
-        %tmp.182 = lgetv %dc;
-        symbol [ dc %tmp.182 220 8 10 ];
-        symbol [ drawCircle %tmp.183 220 11 21 ];
-        %tmp.183 = getv function %tmp.182 :drawCircle;
-        %tmp.184 = lgetv %x.8;
-        symbol [ x %tmp.184 220 22 23 ];
-        %tmp.185 = lgetv %progressY.6;
-        symbol [ progressY %tmp.185 220 25 34 ];
-        %tmp.186 = 2;
-        invoke %tmp.182 %tmp.183(%tmp.184, %tmp.185, %tmp.186);
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_218_11_221_4_stop:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_215_4_221_4_if_end:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_40_222_0_stop:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_incr:
-[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 211 ]
-        %tmp.189 = lgetv %i.7;
-        symbol [ i %tmp.189 211 35 36 ];
-        %tmp.190 = add %tmp.189 1;
-        lputv %i.7 %tmp.190;
-        symbol [ i %i.7 211 35 36 ];
-        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_test;
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_211_0_222_0_for_end:
-_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_148_40_225_4_stop:
+        symbol [ totalStations %totalStations.5 210 4 17 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 212 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
+        %centerX.6 = local;
+        symbol [ centerX %centerX.6 212 4 11 ];
+        %tmp.141 = lgetv %width.3;
+        symbol [ width %tmp.141 212 14 19 ];
+        %tmp.142 = 2;
+        %tmp.143 = div %tmp.141 %tmp.142;
+        lputv %centerX.6 %tmp.143;
+        symbol [ centerX %centerX.6 212 4 11 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 213 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
+        %centerY.7 = local;
+        symbol [ centerY %centerY.7 213 4 11 ];
+        %tmp.144 = lgetv %height.4;
+        symbol [ height %tmp.144 213 14 20 ];
+        %tmp.145 = 2;
+        %tmp.146 = div %tmp.144 %tmp.145;
+        lputv %centerY.7 %tmp.146;
+        symbol [ centerY %centerY.7 213 4 11 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 215 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
+        %radius.8 = local;
+        symbol [ radius %radius.8 215 4 10 ];
+        %tmp.147 = lgetv %width.3;
+        symbol [ width %tmp.147 215 13 18 ];
+        %tmp.148 = 2;
+        %tmp.149 = div %tmp.147 %tmp.148;
+        %tmp.150 = 20;
+        %tmp.151 = sub %tmp.149 %tmp.150;
+        lputv %radius.8 %tmp.151;
+        symbol [ radius %radius.8 215 4 10 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 218 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
+        %startAngle.9 = local;
+        symbol [ startAngle %startAngle.9 218 4 14 ];
+        %tmp.152 = 30.0;
+        lputv %startAngle.9 %tmp.152;
+        symbol [ startAngle %startAngle.9 218 4 14 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 219 0 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop" ]
+        %endAngle.10 = local;
+        symbol [ endAngle %endAngle.10 219 4 12 ];
+        %tmp.153 = 150.0;
+        lputv %endAngle.10 %tmp.153;
+        symbol [ endAngle %endAngle.10 219 4 12 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 221 0 ]
+        for @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_test @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_incr @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_init:
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_begin" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_end" ]
+        %i.11 = local;
+        symbol [ i %i.11 221 9 10 ];
+        %tmp.154 = 0;
+        lputv %i.11 %tmp.154;
+        symbol [ i %i.11 221 9 10 ];
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_test:
+        %tmp.155 = lgetv %i.11;
+        symbol [ i %tmp.155 221 16 17 ];
+        %tmp.156 = lgetv %totalStations.5;
+        symbol [ totalStations %tmp.156 221 20 33 ];
+        %tmp.157 = lt %tmp.155 %tmp.156;
+        bf %tmp.157 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_begin:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 223 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_stop" ]
+        %angle.12 = local;
+        symbol [ angle %angle.12 223 8 13 ];
+        %tmp.158 = lgetv %endAngle.10;
+        symbol [ endAngle %tmp.158 223 16 24 ];
+        %tmp.159 = lgetv %endAngle.10;
+        symbol [ endAngle %tmp.159 223 29 37 ];
+        %tmp.160 = lgetv %startAngle.9;
+        symbol [ startAngle %tmp.160 223 40 50 ];
+        %tmp.161 = sub %tmp.159 %tmp.160;
+        %tmp.162 = lgetv %i.11;
+        symbol [ i %tmp.162 223 54 55 ];
+        %tmp.163 = mul %tmp.161 %tmp.162;
+        %tmp.164 = lgetv %totalStations.5;
+        symbol [ totalStations %tmp.164 223 59 72 ];
+        %tmp.165 = 1;
+        %tmp.166 = sub %tmp.164 %tmp.165;
+        %tmp.167 = div %tmp.163 %tmp.166;
+        %tmp.168 = sub %tmp.158 %tmp.167;
+        lputv %angle.12 %tmp.168;
+        symbol [ angle %angle.12 223 8 13 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 225 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_stop" ]
+        %radians.13 = local;
+        symbol [ radians %radians.13 225 8 15 ];
+        %tmp.169 = lgetv %angle.12;
+        symbol [ angle %tmp.169 225 18 23 ];
+        symbol [ Math %tmp.171 225 26 30 ];
+        %tmp.171 = getv ? :Math;
+        symbol [ PI %tmp.172 225 31 33 ];
+        %tmp.172 = getv %tmp.171 :PI;
+        %tmp.173 = mul %tmp.169 %tmp.172;
+        %tmp.174 = 180;
+        %tmp.175 = div %tmp.173 %tmp.174;
+        lputv %radians.13 %tmp.175;
+        symbol [ radians %radians.13 225 8 15 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 227 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_stop" ]
+        %x.14 = local;
+        symbol [ x %x.14 227 8 9 ];
+        %tmp.176 = lgetv %centerX.6;
+        symbol [ centerX %tmp.176 227 12 19 ];
+        %tmp.177 = lgetv %radius.8;
+        symbol [ radius %tmp.177 227 22 28 ];
+        symbol [ Math %tmp.179 227 31 35 ];
+        %tmp.179 = getv ? :Math;
+        symbol [ cos %tmp.180 227 36 39 ];
+        %tmp.180 = getv function %tmp.179 :cos;
+        %tmp.181 = lgetv %radians.13;
+        symbol [ radians %tmp.181 227 40 47 ];
+        %tmp.182 = invoke %tmp.179 %tmp.180(%tmp.181);
+        %tmp.183 = mul %tmp.177 %tmp.182;
+        %tmp.184 = add %tmp.176 %tmp.183;
+        lputv %x.14 %tmp.184;
+        symbol [ x %x.14 227 8 9 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 228 4 ]
+        [ "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_start" "_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_stop" ]
+        %y.15 = local;
+        symbol [ y %y.15 228 8 9 ];
+        %tmp.185 = lgetv %centerY.7;
+        symbol [ centerY %tmp.185 228 12 19 ];
+        %tmp.186 = lgetv %radius.8;
+        symbol [ radius %tmp.186 228 22 28 ];
+        symbol [ Math %tmp.188 228 31 35 ];
+        %tmp.188 = getv ? :Math;
+        symbol [ sin %tmp.189 228 36 39 ];
+        %tmp.189 = getv function %tmp.188 :sin;
+        %tmp.190 = lgetv %radians.13;
+        symbol [ radians %tmp.190 228 40 47 ];
+        %tmp.191 = invoke %tmp.188 %tmp.189(%tmp.190);
+        %tmp.192 = mul %tmp.186 %tmp.191;
+        %tmp.193 = add %tmp.185 %tmp.192;
+        lputv %y.15 %tmp.193;
+        symbol [ y %y.15 228 8 9 ];
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 230 4 ]
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_4_255_4_if_stmt:
+        %tmp.194 = lgetv %i.11;
+        symbol [ i %tmp.194 230 8 9 ];
+        symbol [ currentStation %tmp.196 230 13 27 ];
+        %tmp.196 = getv ? :currentStation;
+        %tmp.197 = lte %tmp.194 %tmp.196;
+        bf %tmp.197 @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_4_255_4_if_else_false;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_4_255_4_if_true:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_29_243_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 232 8 ]
+        %tmp.198 = lgetv %dc;
+        symbol [ dc %tmp.198 232 8 10 ];
+        symbol [ setColor %tmp.199 232 11 19 ];
+        %tmp.199 = getv function %tmp.198 :setColor;
+        symbol [ Graphics %tmp.200 233 12 20 ];
+        %tmp.200 = getm $.Toybox.Graphics;
+        symbol [ COLOR_YELLOW %tmp.201 233 21 33 ];
+        %tmp.201 = getv %tmp.200 :COLOR_YELLOW;
+        symbol [ Graphics %tmp.202 234 12 20 ];
+        %tmp.202 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.203 234 21 32 ];
+        %tmp.203 = getv %tmp.202 :COLOR_WHITE;
+        invoke %tmp.198 %tmp.199(%tmp.201, %tmp.203);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 237 8 ]
+        %tmp.204 = lgetv %dc;
+        symbol [ dc %tmp.204 237 8 10 ];
+        symbol [ fillCircle %tmp.205 237 11 21 ];
+        %tmp.205 = getv function %tmp.204 :fillCircle;
+        %tmp.206 = lgetv %x.14;
+        symbol [ x %tmp.206 238 12 13 ];
+        %tmp.207 = lgetv %y.15;
+        symbol [ y %tmp.207 239 12 13 ];
+        %tmp.208 = 4;
+        invoke %tmp.204 %tmp.205(%tmp.206, %tmp.207, %tmp.208);
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_29_243_4_stop:
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_4_255_4_if_end;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_4_255_4_if_else_false:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_243_11_255_4_start:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 245 8 ]
+        %tmp.209 = lgetv %dc;
+        symbol [ dc %tmp.209 245 8 10 ];
+        symbol [ setColor %tmp.210 245 11 19 ];
+        %tmp.210 = getv function %tmp.209 :setColor;
+        symbol [ Graphics %tmp.211 246 12 20 ];
+        %tmp.211 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.212 246 21 32 ];
+        %tmp.212 = getv %tmp.211 :COLOR_WHITE;
+        symbol [ Graphics %tmp.213 247 12 20 ];
+        %tmp.213 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.214 247 21 38 ];
+        %tmp.214 = getv %tmp.213 :COLOR_TRANSPARENT;
+        invoke %tmp.209 %tmp.210(%tmp.212, %tmp.214);
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 250 8 ]
+        %tmp.215 = lgetv %dc;
+        symbol [ dc %tmp.215 250 8 10 ];
+        symbol [ drawCircle %tmp.216 250 11 21 ];
+        %tmp.216 = getv function %tmp.215 :drawCircle;
+        %tmp.217 = lgetv %x.14;
+        symbol [ x %tmp.217 251 12 13 ];
+        %tmp.218 = lgetv %y.15;
+        symbol [ y %tmp.218 252 12 13 ];
+        %tmp.219 = 3;
+        invoke %tmp.215 %tmp.216(%tmp.217, %tmp.218, %tmp.219);
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_243_11_255_4_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_230_4_255_4_if_end:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_40_256_0_stop:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_incr:
+[ "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc" 221 ]
+        %tmp.222 = lgetv %i.11;
+        symbol [ i %tmp.222 221 35 36 ];
+        %tmp.223 = add %tmp.222 1;
+        lputv %i.11 %tmp.223;
+        symbol [ i %i.11 221 35 36 ];
+        goto @_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_test;
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_221_0_256_0_for_end:
+_home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxTraingView_mc_150_40_259_4_stop:
     }
 }
 [ @file = "/home/noxx/Documents/Projet Garmin-Hyrox/Garmin-Hyrox/source/Garmin-HyroxTraingView.mc"; @line = 1; ]

@@ -192,28 +192,26 @@ _home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxFinishV
         %tmp.33 = lgetv %width.2;
         symbol [ width %tmp.33 51 4 9 ];
         %tmp.34 = 2;
-        %tmp.35 = mul %tmp.33 %tmp.34;
-        %tmp.36 = 3;
-        %tmp.37 = div %tmp.35 %tmp.36;
-        %tmp.38 = lgetv %height.3;
-        symbol [ height %tmp.38 52 4 10 ];
-        %tmp.39 = 1.5;
-        %tmp.40 = div %tmp.38 %tmp.39;
+        %tmp.35 = div %tmp.33 %tmp.34;
+        %tmp.36 = lgetv %height.3;
+        symbol [ height %tmp.36 52 4 10 ];
+        %tmp.37 = 2;
+        %tmp.38 = div %tmp.36 %tmp.37;
+        %tmp.39 = 10;
+        %tmp.40 = sub %tmp.38 %tmp.39;
         symbol [ Graphics %tmp.41 53 4 12 ];
         %tmp.41 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.42 53 13 24 ];
-        %tmp.42 = getv %tmp.41 :FONT_MEDIUM;
-        %tmp.43 = "Temps Total : ";
-        %tmp.44 = self;
-        symbol [ getTotalTime %tmp.45 54 23 35 ];
-        %tmp.45 = getv function %tmp.44 :getTotalTime;
-        %tmp.46 = invoke %tmp.44 %tmp.45();
-        %tmp.47 = add %tmp.43 %tmp.46;
-        symbol [ Graphics %tmp.48 55 4 12 ];
-        %tmp.48 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_RIGHT %tmp.49 55 13 31 ];
-        %tmp.49 = getv %tmp.48 :TEXT_JUSTIFY_RIGHT;
-        invoke %tmp.31 %tmp.32(%tmp.37, %tmp.40, %tmp.42, %tmp.47, %tmp.49);
+        symbol [ FONT_SYSTEM_NUMBER_MILD %tmp.42 53 13 36 ];
+        %tmp.42 = getv %tmp.41 :FONT_SYSTEM_NUMBER_MILD;
+        %tmp.43 = self;
+        symbol [ getTotalTime %tmp.44 54 4 16 ];
+        %tmp.44 = getv function %tmp.43 :getTotalTime;
+        %tmp.45 = invoke %tmp.43 %tmp.44();
+        symbol [ Graphics %tmp.46 55 4 12 ];
+        %tmp.46 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.47 55 13 32 ];
+        %tmp.47 = getv %tmp.46 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.31 %tmp.32(%tmp.35, %tmp.40, %tmp.42, %tmp.45, %tmp.47);
 _home_noxx_Documents_Projet_Garmin_Hyrox_Garmin_Hyrox_source_Garmin_HyroxFinishView_mc_33_40_60_4_stop:
     }
 }
