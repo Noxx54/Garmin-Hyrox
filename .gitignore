@@ -4,6 +4,11 @@ build/
 *.prg
 *.iq
 *.debug.xml
+gen/
+mir/
+internal-mir/
+
+
 
 # IDE
 .vscode/

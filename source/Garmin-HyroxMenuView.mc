@@ -24,7 +24,7 @@ var stations as Array<String> = [
     "Running 8 : 1km",
     "Wall Balls"
 ];
-var isReady = false;
+//var isReady = false;
 
 class Garmin_HyroxMenuView extends WatchUi.View {
 

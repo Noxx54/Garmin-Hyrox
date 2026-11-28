@@ -5,7 +5,7 @@ import Toybox.WatchUi;
 class Garmin_HyroxMenuDelegate extends WatchUi.BehaviorDelegate {
     
     var menuView as Garmin_HyroxMenuView;
-    var enabledStations;
+    //var enabledStations;
 
 
     function initialize(view) {
@@ -65,10 +65,19 @@ function onPreviousPage() as Boolean {
     return true;
 }
 function onKey(keyEvent as KeyEvent) as Boolean {
+    
+    var key = keyEvent.getKey();
+
+    //Si on presse le bouton du haut on passe à l'écran suivant
+    if (key == WatchUi.KEY_ENTER) {
+    
 
     var trainingView = new Garmin_HyroxTrainingView();
     trainingView.enabledStations = menuView.stationEnabled;
     trainingView.buildWorkoutStations();
+    if (trainingView.workoutStations.size() == 0) {
+    return true; // on ne lance rien
+}
     trainingView.startActivity();
 
     WatchUi.pushView(
@@ -78,5 +87,13 @@ function onKey(keyEvent as KeyEvent) as Boolean {
     );
 
     return true;
+    
+    }
+    if (key == WatchUi.KEY_ESC) {
+            return false;
+
+    }
+   return false;
+
 }
 }
