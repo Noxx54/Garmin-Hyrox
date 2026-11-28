@@ -43,8 +43,10 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
     var workoutStations as Array<String> = [];
     var heartRate = 0;
     var stationTimes as Array<Number> = [];
+    var roxzoneState = false;
+    var roxzoneTimes as Array<Number> = [];
+    var roxzonesecond = 0;
 
-   // var lapModeField2;
     // fin des variables
 
     
@@ -67,7 +69,14 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
     function onTimer() as Void {
     
             totalSeconds++;
+            if(roxzoneState == false){
             stationSeconds++;
+
+           }
+            else{
+                roxzonesecond++;
+                
+            }
             WatchUi.requestUpdate();
         
     }
@@ -95,7 +104,18 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
 
     return minutes + ":" + seconds;
 }
+//Fonction qui ajoute le temps en roxzone
+function getRoxzoneTime() as Lang.String {
 
+    var minutes = roxzonesecond / 60;
+    var seconds = roxzonesecond % 60;
+
+    if (seconds < 10) {
+        return minutes + ":0" + seconds;
+    }
+
+    return minutes + ":" + seconds;
+}
 // fonction qui retourne le temps total écoulé formatté
   function getTotalTime() as Lang.String {
 
@@ -152,7 +172,6 @@ function buildWorkoutStations() as Void {
 //Fin de la fonction de selection
 
     function onUpdate(dc as Dc) as Void {
-
       dc.clear();         //Nettoyage de l'écran
         
         var bitmap = WatchUi.loadResource(Rez.Drawables.fondvide); //Chargement du fond d'écran
@@ -186,6 +205,7 @@ function buildWorkoutStations() as Void {
             "Temps total : "+ getTotalTime(),
               Graphics.TEXT_JUSTIFY_CENTER
         );
+        if(roxzoneState == false){
         dc.drawText(
             width / 2,
             height * 2 / 5 - 15,
@@ -202,6 +222,24 @@ function buildWorkoutStations() as Void {
             "Temps Station : "+ getStationTime(),
               Graphics.TEXT_JUSTIFY_CENTER
         );
+        }
+        else{
+            dc.drawText(
+            width / 2,
+            height * 2 / 5 - 15,
+            Graphics.FONT_TINY,
+            "Roxzone -> " + workoutStations[currentStation + 1],              
+            Graphics.TEXT_JUSTIFY_CENTER
+        );
+            dc.drawText(
+            width / 2,
+            height * 3 / 5 - 15,
+            Graphics.FONT_TINY,
+            "Temps Roxzone : "+ getRoxzoneTime(),
+              Graphics.TEXT_JUSTIFY_CENTER
+        );
+        }   
+
         //Affichage de la fréquence cardiaque
         dc.drawText( 
              width / 2,
@@ -260,5 +298,7 @@ for (var i = 0; i < totalStations; i++) {
 }
 // Fin affichage progression
         
+ 
+
     }
 }

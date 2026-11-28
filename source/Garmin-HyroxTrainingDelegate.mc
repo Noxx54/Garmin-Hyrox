@@ -5,6 +5,7 @@ import Toybox.Attention;
 var trainingView;
 
 
+
 class Garmin_HyroxTrainingDelegate extends WatchUi.BehaviorDelegate {
 
 
@@ -16,16 +17,18 @@ function initialize(view) {
 }
 
 function onKey(keyEvent as KeyEvent) as Boolean {
- //trainingView.lapModeField.setData(2);
-  //trainingView.lapModeField2.setData(2);
 
     //Bouton du haut mets en pause le timer et le relance si il est en pause
     if (keyEvent.getKey() == WatchUi.KEY_ENTER) {
 
+        Attention.vibrate([
+        new Attention.VibeProfile(100, 300)
+    ]);
+
     trainingView.workouttimer.stop();
+    
 
     var pauseView = new Garmin_HyroxPauseView();
-
     WatchUi.pushView(
         pauseView,
         new Garmin_HyroxPauseDelegate(pauseView),
@@ -36,19 +39,36 @@ function onKey(keyEvent as KeyEvent) as Boolean {
 }
     //fin fonction bouiton haut 
 
-    if (trainingView.currentStation < trainingView.workoutStations.size() - 1) {
-    trainingView.currentStation++;
+
+    //Debut bouton bas
+if (keyEvent.getKey() == WatchUi.KEY_ESC) {
+    if(trainingView.roxzoneState ==true)
+    {
+        trainingView.currentStation++;
+trainingView.roxzoneTimes.add(trainingView.roxzonesecond);
+        trainingView.activitySession.addLap();
+        trainingView.roxzoneState = false;
+        Attention.vibrate([new Attention.VibeProfile(100, 300)]);
+
+    }
+
+    else{
+
     
-//    trainingView.lapModeField.setData(2);
+    if (trainingView.currentStation < trainingView.workoutStations.size() - 1) {
     trainingView.stationTimes.add(trainingView.stationSeconds);
     trainingView.activitySession.addLap();
     trainingView.stationSeconds = 0;
+    trainingView.roxzoneState = true;
+    trainingView.roxzonesecond = 0;
+
     Attention.vibrate([new Attention.VibeProfile(100, 300)]);
 }
 else {
-    Attention.vibrate([
-    new Attention.VibeProfile(100, 300)
-]);
+    Attention.vibrate([new Attention.VibeProfile(100, 300)]);
+
+
+
     trainingView.stationTimes.add(trainingView.stationSeconds);
     trainingView.activitySession.addLap();
     trainingView.workouttimer.stop();
@@ -66,7 +86,10 @@ else {
     );
     return true;
 }
-    //WatchUi.requestUpdate();
+}
+}
+
+//Fin appui bouton
     return true;
 
 }

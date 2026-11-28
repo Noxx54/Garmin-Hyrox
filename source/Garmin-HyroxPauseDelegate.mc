@@ -14,6 +14,9 @@ class Garmin_HyroxPauseDelegate extends WatchUi.BehaviorDelegate {
 
     if (keyEvent.getKey() == WatchUi.KEY_ENTER) {
         WatchUi.popView(WatchUi.SLIDE_DOWN);
+        Attention.vibrate([
+        new Attention.VibeProfile(100, 300)
+    ]);
     }
 
     return true;
