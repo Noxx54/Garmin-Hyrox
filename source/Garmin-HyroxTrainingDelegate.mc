@@ -16,7 +16,9 @@ function initialize(view) {
 }
 
 function onKey(keyEvent as KeyEvent) as Boolean {
-    
+ //trainingView.lapModeField.setData(2);
+  //trainingView.lapModeField2.setData(2);
+
     //Bouton du haut mets en pause le timer et le relance si il est en pause
     if (keyEvent.getKey() == WatchUi.KEY_ENTER) {
 
@@ -37,13 +39,11 @@ function onKey(keyEvent as KeyEvent) as Boolean {
     if (trainingView.currentStation < trainingView.workoutStations.size() - 1) {
     trainingView.currentStation++;
     
-    trainingView.lapModeField.setData(2);
+//    trainingView.lapModeField.setData(2);
     trainingView.stationTimes.add(trainingView.stationSeconds);
     trainingView.activitySession.addLap();
     trainingView.stationSeconds = 0;
-    Attention.vibrate([
-    new Attention.VibeProfile(100, 300)
-]);
+    Attention.vibrate([new Attention.VibeProfile(100, 300)]);
 }
 else {
     Attention.vibrate([

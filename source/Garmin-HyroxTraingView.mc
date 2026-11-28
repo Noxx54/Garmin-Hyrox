@@ -13,7 +13,7 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
 // les variables 
 
     var activitySession;
-    var lapModeField;
+  //  var lapModeField;
     var currentStation = 0;
     var totalSeconds = 0;
     var stationSeconds = 0;
@@ -43,6 +43,8 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
     var workoutStations as Array<String> = [];
     var heartRate = 0;
     var stationTimes as Array<Number> = [];
+
+   // var lapModeField2;
     // fin des variables
 
     
@@ -111,22 +113,24 @@ class Garmin_HyroxTrainingView extends WatchUi.View {
     function startActivity() as Void {
         activitySession = ActivityRecording.createSession({
         :name => "HYROX",
-        :sport => Activity.SPORT_GENERIC
+       //:sport => Activity.SPORT_GENERIC
+        :sport => Activity.SPORT_HIIT,
+        :subSport => Activity.SUB_SPORT_HIIT
         
     });
 
     //ajout du type de sport a l'activité exportée sur Garmin Connect
-    lapModeField = activitySession.createField(
-    "MODE",
-    0,
-    FitContributor.DATA_TYPE_UINT8,
-    {
-        :count => 1,
-        :mesgType => FitContributor.MESG_TYPE_LAP,
-        :units => "",
-        :nativeNum => 0
-    }
-);
+    //lapModeField = activitySession.createField(
+    //"MODE",
+   // 0,
+   // FitContributor.DATA_TYPE_UINT8,
+    //{
+    //    :count => 1,
+    //    :mesgType => FitContributor.MESG_TYPE_LAP,
+    //    :units => "",
+    //    :nativeNum => 0
+   // }
+//);
     //Fin de l'ajout du type de sport a l'activité exportée sur Garmin Connect
 
     //Demarrage de l'activité
